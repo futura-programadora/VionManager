@@ -3,11 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
     <title>VionManager - Contato</title>
 </head>
 <body>
     <section class="container">
-        
+        <!--CABEÇALHO-->
+        <header>
+            <!--TOPO DO CABEÇALHO-->
+            <section class="top-header">
+                <div class="container-img">
+                    <img src="../images/VionManager_logo.jpg" alt="Logo da vionmanager">
+                    <p class="nome-logo">VionManager</p>
+                </div>
+                <nav class="links">
+                    <a href="../../index.html">Início</a>
+                    <a href="../pages/detalhes.html">Detalhes</a>
+                    <a href="../pages/servicos.html">Serviços</a>
+                    <a href="../pages/contato.html">Contato</a>
+                </nav>
+                <div class="login-cadastro">
+                    <a href="../pages/login.html">Login</a> /
+                    <a href="../pages/cadastro.html">Cadastro</a>
+                </div>
+            </section><br><br>
+        </header>
+
+        <main>
+
+        </main>
+
+        <footer>
+            <div>
+                <img src="../images/VionManager_logo.jpg" alt="Logo da vionmanager" alt="Logo VionManager">
+                <p>o seu feedback é importante para a VionManager</p>
+                <section class="links-footer">
+                    <a href="./site/pages/termos-de-uso.html" target="_blank">Termos de uso</a>
+                    <a href="./site/pages/politica-de-privacidade.html" target="_blank">Política de privacidade</a>
+                    <a href="./site/pages/servicos.html" target="_blank">Outros Serviços</a>
+                </section>
+            </div>
+            <div>
+                <p class="navegacao-rapida">
+                    Navegação Rápida
+                </p>
+
+                <section class="navegacao-footer">
+                    <a href="#">Início</a>
+                    <a href="./site/pages/detalhes.html">Detalhes</a>
+                    <a href="./site/pages/servicos.html">Serviços</a>
+                    <a href="./site/pages/contato.html">Contato</a>
+                </section>
+            </div>
+            <div>
+                <p class="redes-titulo">
+                    Redes Sociais
+                </p>
+
+                <section class="redes-container">
+                    <a href="https://www.instagram.com/dev_by_dani/" target="_blank">
+                        <!--icone instagran-->
+                        <i class="ri-instagram-line"></i>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61565021014113" target="_blank">
+                        <!--icone facebook-->
+                        <i class="ri-facebook-fill"></i>
+                    </a>
+                    <a href="https://futura-programadora.github.io/VionTech-ofc/" target="_blank">
+                        <!--icone site viontech-->
+                        <i class="ri-pages-fill"></i>
+                    </a>
+                </section>
+            </div>
+        </footer>
+        <section class="copy">
+            <p>&copy; <span id="current-year"></span> VionManager / VIonTech. Todos os direitos reservados.</p>
+            <script>//data do ano
+                document.getElementById('current-year').textContent = new Date().getFullYear();
+            </script>
+        </section>
     </section>
 </body>
 </html>
