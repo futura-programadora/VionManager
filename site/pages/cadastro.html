@@ -1,13 +1,114 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VionManager - Cadastro</title>
 </head>
+
 <body>
     <section class="container">
-        
+        <form action="" class="cadastro">
+            <!--NAVEGAÇÃO DE LOGIN E CADASTRO-->
+            <img src="../images/VionManager_logo.jpg" alt="">
+            <div class="login-ou-cadastro">
+                <a href="./login.html">Login</a>
+                <a href="#">Cadastro</a>
+            </div><br>
+
+            <!--FORMULARIO DE CADASTRO-->
+            <form >
+                <!--PLANOS-->
+                <select name="planos" id="planos" class="planos" required>
+                    <option value="">Selecione um plano</option>
+                    <option value="plano_gratuito">Teste de 7 dias </option>
+                    <option value="plano_mensal">Plano mensal - R$ 49</option>
+                    <option value="plano_anual">Plano Anual - R$ 480</option>
+                </select>
+
+                <fieldset>
+                    <legend>
+                        <label for="nomeEmpresa">Nome da Empresa / profissão</label>
+                    </legend>
+                    <input type="text" name="nomeEmpresa" id="nomeEmpresa">
+                </fieldset>
+
+                <fieldset>
+                    <legend>
+                        <label for="CNPJ">CNPJ / CPF (MEI)</label>
+                    </legend>
+                    <input type="number" name="CNPJ" id="CNPJ" minlength="11" maxlength="14">
+                </fieldset>
+
+                <fieldset>
+                    <legend>
+                        <label for="responsavel">Nome do Responsavel</label>
+                    </legend>
+                    <input type="text" name="responsavel" id="responsavel">
+                </fieldset><br>
+
+                <!--TIPO DE ENDEREÇO-->
+                <select name="" id="">
+                    <option value="">tipo de endereço</option>
+                    <option value="Digital">Sem local físico</option>
+                    <option value="Fisico">Físico</option>
+                </select>
+
+                <fieldset>
+                    <legend>
+                        <label for="rua">Rua</label>
+                    </legend>
+                    <input type="text" name="rua" id="rua">
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        <label for="numero">Número</label>
+                    </legend>
+                    <input type="text" name="numero" id="numero">
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        <label for="bairro">Bairro</label>
+                    </legend>
+                    <input type="text" name="bairro" id="bairro">
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        <label for="cidade">Cidade</label>
+                    </legend>
+                    <input type="text" name="cidade" id="cidade">
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        <label for="estado">Estado</label>
+                    </legend>
+                    <input type="text" name="estado" id="estado">
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        <label for="cep">CEP</label>
+                    </legend>
+                    <input type="text" name="cep" id="cep">
+                </fieldset><br>
+
+                <!--ACEITAÇÃO DOS TERMOS E POLITICA DE PRIVACIDADE-->
+                <input type="checkbox" name="aceitarTermos" id="aceitarTermos">
+
+                <label for="aceitarTermos">Aceito os <a href="./termos-de-uso.html">Termos de uso</a>  e a <a href="./politica-de-privacidade.html">Politica de privacidade</a>!</label><br>
+
+                <!--AUTORIZAÇÃO DE RECOMENDAÇÃO DA TELA PRINCIPAL-->
+                <input type="checkbox" name="recomendarEmpresa" id="recomendarEmpresa">
+
+                <label for="recomendarEmpresa">Podemos recomendar sua empresa na tela principal do nosso site?</label>
+            </form>
+
+
+            <button class="cadastrar">Cadastrar</button>
+            <a href="../../index.html">- Voltar </a>
+
+        </form>
     </section>
 </body>
+
 </html>

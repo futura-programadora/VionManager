@@ -1,13 +1,45 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VionManager - Login</title>
 </head>
+
 <body>
     <section class="container">
-        
+        <form action="" class="login">
+            <img src="../images/VionManager_logo.jpg" alt="">
+            <div class="login-ou-cadastro">
+                <a href="#">Login</a>
+                <a href="./cadastro.html">Cadastro</a>
+            </div><br>
+
+            <fieldset>
+                <legend><label for="cpfEmail">CNPJ/CPF ou Email</label></legend>
+                <input type="text" name="cpfEmail" id="cpfEmail" required>
+            </fieldset>
+
+            <fieldset>
+                <legend><label for="senha">Senha</label></legend>
+                <input type="password" name="senha" id="senha" required>
+            </fieldset>
+
+            <fieldset>
+
+                <legend><label for="confirmarSenha">Confirmar senha</label></legend>
+                <input type="password" name="confirmarSenha" id="confirmarSenha" required>
+            </fieldset>
+
+            <a href="../pages/recuperarConta.html">Perdeu acesso? recupere sua conta!</a><br>
+
+            <button class="logar">Logar</button>
+
+            <a href="../../index.html">- Voltar </a>
+
+        </form>
     </section>
 </body>
+
 </html>
