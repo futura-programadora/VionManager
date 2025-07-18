@@ -19,29 +19,166 @@
 
 
             <section class="menu-normal">
-                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png" alt=""></a>
+                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
+                        alt=""></a>
                 <a href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt=""></a>
                 <a href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt=""></a>
                 <a href="#"><img src="../images/icons/archive-stack-fill (1).png" alt=""></a>
                 <a href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png" alt=""></a>
-                <a href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png" alt=""></a><br><br><br><br>
+                <a href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
+                        alt=""></a><br><br><br><br>
                 <a href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt=""></a>
             </section>
 
             <div id="menu-popover" popover>
-                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png" alt="">Painel Geral</a>
+                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
+                        alt="">Painel Geral</a>
                 <a href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt="">Clientes</a>
                 <a href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt="">Vendas</a>
                 <a href="#"><img src="../images/icons/archive-stack-fill (1).png" alt="">Produtos e Serviços</a>
-                <a href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png" alt="">Financeiro</a>
-                <a href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png" alt="">Configurações</a><br><br><br><br>
+                <a href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png"
+                        alt="">Financeiro</a>
+                <a href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
+                        alt="">Configurações</a><br><br><br><br>
                 <a href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt="">Ajuda</a>
             </div>
         </section>
 
         <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
         <section class="tela-de-movimento">
-            <p>tela De produtos e serviços</p>
+            <!-- Filtro -->
+            <section class="container-filtro-add">
+                <section class="filtro-container">
+                    <h2>Filtrar serviços ou produtos</h2>
+                    <section class="filtro">
+                        <select name="filtro-tipo" id="filtro-tipo">
+                            <option value="">Tipo</option>
+                            <option value="produto">Produto</option>
+                            <option value="servico">Serviço</option>
+                        </select>
+
+                        <select name="filtro-categoria" id="filtro-categoria">
+                            <option value="">Categoria</option>
+                            <option value="roupa">Roupa</option>
+                            <option value="eletronico">Eletrônico</option>
+                            <!-- Adicione outras categorias -->
+                        </select>
+
+                        <select name="filtro-status" id="filtro-status">
+                            <option value="">Status do estoque</option>
+                            <option value="disponivel">Disponível</option>
+                            <option value="esgotado">Esgotado</option>
+                            <option value="baixo">Estoque Baixo</option>
+                        </select>
+
+                        <input type="text" name="busca-nome" id="busca-nome" placeholder="Buscar por nome">
+                    </section>
+                    <button id="Aplicar-button">Aplicar Filtros</button>
+                </section>
+
+                <button popovertarget="add-produto-servico">+ Novo Produto / Serviço</button>
+            </section>
+
+            <!-- CADASTRAR NOVO PRODUTO/SERVIÇO -->
+            <section popover id="add-produto-servico" class="cadastrar-container">
+                <fieldset>
+                    <legend><label for="nome-item">Nome</label></legend>
+                    <input id="nome-item" name="nome-item" type="text">
+                </fieldset>
+
+                <fieldset>
+                    <legend><label for="tipo-item">Tipo</label></legend>
+                    <select id="tipo-item" name="tipo-item">
+                        <option value="">Selecionar</option>
+                        <option value="produto">Produto</option>
+                        <option value="servico">Serviço</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend><label for="categoria-item">Categoria</label></legend>
+                    <input id="categoria-item" name="categoria-item" type="text">
+                </fieldset>
+
+                <fieldset>
+                    <legend><label for="preco-item">Preço</label></legend>
+                    <input id="preco-item" name="preco-item" type="number" step="0.01">
+                </fieldset>
+
+                <fieldset>
+                    <legend><label for="estoque-atual">Estoque atual</label></legend>
+                    <input id="estoque-atual" name="estoque-atual" type="number">
+                </fieldset>
+
+                <fieldset>
+                    <legend><label for="estoque-minimo">Estoque mínimo</label></legend>
+                    <input id="estoque-minimo" name="estoque-minimo" type="number">
+                </fieldset>
+
+                <fieldset>
+                    <legend><label for="status-item">Status</label></legend>
+                    <select id="status-item" name="status-item">
+                        <option value="">Selecionar</option>
+                        <option value="disponivel">Disponível</option>
+                        <option value="esgotado">Esgotado</option>
+                        <option value="baixo">Estoque Baixo</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Ações</legend>
+                    <button type="button">Editar</button>
+                    <button type="button">Excluir</button>
+                </fieldset>
+
+                <button id="salvar-item">Salvar Produto / Serviço</button>
+            </section>
+
+            <section class="alerta-estoque">
+                <!--SO APARECE CASO HAJA FALTA DE ALGUM PRODUTO -->
+            </section>
+
+            <!-- TABELA DE PRODUTOS/SERVIÇOS -->
+            <section class="tabela-clientes">
+                <section class="relatorio">
+                    <h2>Produtos / Serviços Cadastrados</h2>
+                    <button class="exportar">Exportar PDF</button>
+                </section>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Tipo</th>
+                            <th>Categoria</th>
+                            <th>Preço (R$)</th>
+                            <th>Estoque Atual</th>
+                            <th>Estoque Mínimo</th>
+                            <th>Status</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Exemplo de item -->
+                        <tr>
+                            <td>Camisa Polo</td>
+                            <td>Produto</td>
+                            <td>Roupas</td>
+                            <td>89,90</td>
+                            <td>15</td>
+                            <td>5</td>
+                            <td>Disponível</td>
+                            <td>
+                                <button popovertarget="add-produto-servico">Editar ou excluir</button>
+                                
+                            </td>
+                        </tr>
+                        <!-- Outras linhas com JS ou backend -->
+                    </tbody>
+                </table>
+            </section>
+
+
         </section>
     </section>
 </body>

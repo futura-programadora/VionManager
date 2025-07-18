@@ -19,7 +19,8 @@
 
 
             <section class="menu-normal">
-                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png" alt=""></a>
+                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
+                        alt=""></a>
                 <a href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt=""></a>
                 <a href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt=""></a>
                 <a href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt=""></a>
@@ -29,11 +30,14 @@
             </section>
 
             <div id="menu-popover" popover>
-                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png" alt="">Painel Geral</a>
+                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
+                        alt="">Painel Geral</a>
                 <a href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt="">Clientes</a>
                 <a href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt="">Vendas</a>
-                <a href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt="">Produtos e Serviços</a>
-                <a href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png" alt="">Financeiro</a>
+                <a href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt="">Produtos e
+                    Serviços</a>
+                <a href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png"
+                        alt="">Financeiro</a>
                 <a href="#"><img src="../images/icons/settings-3-line (2).png" alt="">Configurações</a><br><br><br><br>
                 <a href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt="">Ajuda</a>
             </div>
@@ -41,7 +45,125 @@
 
         <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
         <section class="tela-de-movimento">
-            <p>tela Configurações</p>
+
+
+            <h1>Configurações da Empresa</h1>
+
+            <!-- Dados da empresa -->
+            <details>
+                <summary>Dados da Empresa</summary>
+                <div>
+                    <label>Nome da Empresa <input type="text" /></label><br />
+                    <label>CNPJ/CPF <input type="text" /></label><br />
+                    <label>Email Empresarial <input type="email" /></label><br />
+                    <label>Telefone <input type="text" /></label><br />
+                    <label>Logotipo <input type="file" /></label>
+                </div>
+            </details>
+
+            <!-- Preferências gerais -->
+            <details>
+                <summary>Preferências Gerais</summary>
+                <div>
+                    <label>Idioma
+                        <select>
+                            <option>Português</option>
+                            <option>Inglês</option>
+                        </select>
+                    </label><br />
+                    <label>Tema do sistema
+                        <select>
+                            <option>Claro</option>
+                            <option>Escuro</option>
+                        </select>
+                    </label><br />
+                    <label>Fuso Horário
+                        <input type="text" placeholder="Ex: GMT-3" />
+                    </label>
+                </div>
+            </details>
+
+            <!-- Financeiro -->
+            <details>
+                <summary>Financeiro</summary>
+                <div>
+                    <label>Moeda padrão
+                        <select>
+                            <option>R$ - Real</option>
+                            <option>$ - Dólar</option>
+                            <option>€ - Euro</option>
+                        </select>
+                    </label><br />
+                    <label>Vencimento padrão
+                        <input type="number" placeholder="Dias após venda" />
+                    </label><br />
+                    <label>Formato de data
+                        <select>
+                            <option>dd/mm/aaaa</option>
+                            <option>mm/dd/aaaa</option>
+                        </select>
+                    </label>
+                </div>
+            </details>
+
+            <!-- Notificações -->
+            <details>
+                <summary>Notificações</summary>
+                <div>
+                    <label><input type="checkbox" /> Notificações por e-mail</label><br />
+                    <label><input type="checkbox" /> Alerta de estoque baixo</label><br />
+                    <label><input type="checkbox" /> Alertar contas a vencer</label>
+                </div>
+            </details>
+
+            <!-- Segurança -->
+            <details>
+                <summary>Segurança e Senha</summary>
+                <div>
+                    <label>Nova Senha <input type="password" /></label><br />
+                    <label>Confirme a Senha <input type="password" /></label><br />
+                    <label><input type="checkbox" /> Ativar autenticação em dois fatores (2FA)</label>
+                </div>
+            </details>
+
+            <!-- Plano atual -->
+            <details>
+                <summary>Plano Atual</summary>
+                <div>
+                    <p><strong>Plano:</strong> Essencial</p>
+                    <p><strong>Recursos disponíveis:</strong> 5 usuários, 100 clientes, exportações limitadas</p>
+                    <button>Alterar Plano</button>
+                </div>
+            </details>
+
+            <!-- Personalização de tela -->
+            <details>
+                <summary>Personalização de Tela</summary>
+                <div>
+                    <label>Cor do sistema
+                        <input type="color" value="#A855F7" />
+                    </label><br />
+                    <label>Layout preferido
+                        <select>
+                            <option>Menu lateral fixo</option>
+                            <option>Menu retrátil</option>
+                        </select>
+                    </label>
+                </div>
+            </details>
+
+            <!-- Backup -->
+            <details>
+                <summary>Backup</summary>
+                <div>
+                    <button>Fazer Backup Manual</button><br />
+                    <p>Último backup: 01/07/2025</p>
+                    <label><input type="checkbox" /> Ativar backup automático semanal</label>
+                </div>
+            </details>
+
+
+
         </section>
     </section>
 </body>
