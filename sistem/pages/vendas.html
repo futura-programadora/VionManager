@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <title>VionManager - Vendas</title>
+</head>
+
+<body>
+    <section class="container">
+
+        <!--MENU FIXO-->
+        <section class="menu">
+            <button popovertarget="menu-popover" class="logo-container">
+                <img src="../images/VionManager_logo.jpg" alt="logo vionManager">
+            </button>
+
+
+            <section class="menu-normal">
+                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
+                        alt=""></a>
+                <a href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt=""></a>
+                <a href="#"><img src="../images/icons/shopping-cart-2-fill (1).png" alt=""></a>
+                <a href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt=""></a>
+                <a href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png" alt=""></a>
+                <a href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
+                        alt=""></a><br><br><br><br>
+                <a href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt=""></a>
+            </section>
+
+            <div id="menu-popover" popover>
+                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
+                        alt="">Painel Geral</a>
+                <a href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt="">Clientes</a>
+                <a href="#"><img src="../images/icons/shopping-cart-2-fill (1).png" alt="">Vendas</a>
+                <a href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt="">Produtos e
+                    Serviços</a>
+                <a href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png"
+                        alt="">Financeiro</a>
+                <a href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
+                        alt="">Configurações</a><br><br><br><br>
+                <a href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt="">Ajuda</a>
+            </div>
+        </section>
+
+        <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
+        <section class="tela-de-movimento">
+            <!--Filtro-->
+            <section class="container-filtro-add">
+                <section class="filtro-container">
+                    <h2>filtrar vendas</h2>
+                    <section class="filtro">
+                        <input type="date" name="filtrar-por-data" id="filtrar-por-data">
+                        <input type="text" name="filtrar-nome-cpf" id="filtrar-nome-cpf" placeholder="Cliente(nome /CPF)">
+                        <input type="text" name="filtrar-por-produto" id="filtrar-por-produto" placeholder="Produto ou serviço">
+                    </section>
+                    <button id="Aplicar-button">Aplicar Filtros</button>
+                </section>
+
+                <button popovertarget="add-pedido">+ Criar pedido</button>
+            </section>
+
+            <!--CADASTRAR NOVO PEDIDO TELA-->
+            <section popover id="add-pedido" class="cadastrar-container">
+                <fieldset>
+
+                    <legend><label for="CPF-cliente">CPF do cliente</label></legend>
+                    <input id="CPF-cliente" name="CPF-cliente" type="text">
+                </fieldset>
+                <fieldset>
+
+                    <legend><label for="nome-cliente">Nome (opcional)</label></legend>
+                    <input id="nome-cliente" name="nome-cliente" type="text">
+                </fieldset>
+                <fieldset>
+                    <legend><label for="email-cliente">Email (opcional)</label></legend>
+                    <input id="email-cliente" name="email-cliente" type="text">
+                </fieldset>
+                <fieldset>
+                    <legend>Itens</legend>
+
+                    <select name="produtos" id="produtos">
+                        <option value="">Selecione o produto</option>
+                    </select>
+
+                    <div class="lista-itens" id="lista-itens">
+                        <!-- Itens adicionados aparecem aqui -->
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend><label for="forma-pagamento">Forma de pagamento</label></legend>
+                    <select name="forma-pagamento" id="forma-pagamento">
+                        <option value="">Escolher</option>
+                        <option value="Debito">Débito</option>
+                        <option value="Credito">Credito</option>
+                        <option value="Pix">Pix</option>
+                    </select>
+                </fieldset>
+
+                <button id="criar-pedido">Criar pedido</button>
+            </section>
+
+            <!--VALORES RELACIONADOS AS VENDAS-->
+            <section class="valores-sobre-vendas">
+                <div class="valor1">
+                    <p>Total do dia</p>
+                    <h2>R$ 1.250,00</h2>
+                </div>
+                <div class="valor2">
+                    <p>Vendas do mês</p>
+                    <h2>R$ 8.430,00</h2>
+                </div>
+                <div class="valor3">
+                    <p>Total de vendas</p>
+                    <h2>152 vendas</h2>
+                </div>
+            </section>
+
+            <!--TABELA SOBRE AS VENDAS -->
+            <section class="tabela-clientes">
+                <section class="relatorio">
+                    <h2>Registros de vendas</h2>
+                    <button class="exportar">Exportar PDF</button>
+                </section>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID Compra</th>
+                            <th>CPF do Cliente</th>
+                            <th>Nome do Cliente</th>
+                            <th>Email do Cliente</th>
+                            <th>Telefone</th>
+                            <th>Compras</th>
+                            <th>Data de Cadastro</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>001</td>
+                            <td>123.456.789-00</td>
+                            <td>João da Silva</td>
+                            <td>joao@gmail.com</td>
+                            <td>(11) 95118-2656</td>
+                            <td>3</td>
+                            <td>16/07/2025</td>
+                        </tr>
+                        <!-- Outras linhas podem ser adicionadas aqui -->
+                    </tbody>
+                </table>
+
+
+            </section>
+        </section>
+    </section>
+</body>
+
+</html>

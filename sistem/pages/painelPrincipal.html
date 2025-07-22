@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <title>VionManager - painel principal</title>
+</head>
+
+<body>
+    <section class="container">
+
+        <!--MENU FIXO-->
+        <section class="menu">
+            <button popovertarget="menu-popover" class="logo-container">
+                <img src="../images/VionManager_logo.jpg" alt="logo vionManager">
+            </button>
+
+
+            <section class="menu-normal">
+                <a href="#"><img src="../images/icons/dashboard-horizontal-fill (3).png" alt=""></a>
+                <a href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt=""></a>
+                <a href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt=""></a>
+                <a href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt=""></a>
+                <a href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png" alt=""></a>
+                <a href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
+                        alt=""></a><br><br><br><br>
+                <a href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt=""></a>
+            </section>
+
+            <div id="menu-popover" popover>
+                <a href="#"><img src="../images/icons/dashboard-horizontal-fill (3).png" alt="">Painel Geral</a>
+                <a href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt="">Clientes</a>
+                <a href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt="">Vendas</a>
+                <a href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt="">Produtos e
+                    Serviços</a>
+                <a href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png"
+                        alt="">Financeiro</a>
+                <a href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
+                        alt="">Configurações</a><br><br><br><br>
+                <a href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt="">Ajuda</a>
+            </div>
+        </section>
+
+        <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
+        <section class="tela-de-movimento">
+            <section class="particao1">
+                <section class="dados-resumidos">
+                    <div class="dado">
+                        <p>Valor geral de Vendas</p>
+                        <h2>R$ 0,0</h2>
+                    </div>
+                    <div class="dado">
+                        <p>Valor geral de Lucros</p>
+                        <h2>R$ 0,0</h2>
+                    </div>
+                    <div class="dado">
+                        <p>Clientes do dia</p>
+                        <h2>0,0</h2>
+                    </div>
+                </section>
+
+                <section class="tabela-compras">
+                    <section class="relatorio">
+                        <h2>Vendas</h2>
+                        <button class="exportar">Exportar PDF</button>
+                    </section>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID Compra</th>
+                                <th>CPF do Cliente</th>
+                                <th>Nome do Cliente</th>
+                                <th>Status</th>
+                                <th>Valor Total</th>
+                                <th>Itens</th>
+                                <th>Forma de Pagamento</th>
+                                <th>Data de Pagamento</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>001</td>
+                                <td>123.456.789-00</td>
+                                <td>João da Silva</td>
+                                <td>Pago</td>
+                                <td>R$ 150,00</td>
+                                <td>3</td>
+                                <td>Cartão de Crédito</td>
+                                <td>16/07/2025</td>
+                            </tr>
+                            <!-- Outras linhas podem ser adicionadas aqui -->
+                        </tbody>
+                    </table>
+                </section>
+
+            </section>
+
+            <!--resumos-->
+            <section class="particao2">
+                <section class="despesas-resumo">
+                    <h2>Despesas</h2>
+                    <div class="despesa"><p>Descrição da despesa que so aparece se ja estiver perto da data.</p></div>
+                </section>
+                <div class="estoque-resumo">
+                        <p>Produtos em falta</p>
+                        <p>Aqui ficara os dados do produto em falta.</p>
+                    </div>
+            </section>
+        </section>
+    </section>
+</body>
+
+</html>

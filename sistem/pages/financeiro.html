@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <title>VionManager - Financeiro</title>
+</head>
+
+<body>
+    <section class="container">
+
+        <!--MENU FIXO-->
+        <section class="menu">
+            <button popovertarget="menu-popover" class="logo-container">
+                <img src="../images/VionManager_logo.jpg" alt="logo vionManager">
+            </button>
+
+
+            <section class="menu-normal">
+                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
+                        alt=""></a>
+                <a href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt=""></a>
+                <a href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt=""></a>
+                <a href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt=""></a>
+                <a href="#"><img src="../images/icons/money-dollar-box-line (1).png" alt=""></a>
+                <a href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
+                        alt=""></a><br><br><br><br>
+                <a href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt=""></a>
+            </section>
+
+            <div id="menu-popover" popover>
+                <a href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
+                        alt="">Painel Geral</a>
+                <a href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt="">Clientes</a>
+                <a href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt="">Vendas</a>
+                <a href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt="">Produtos e
+                    Serviços</a>
+                <a href="#"><img src="../images/icons/money-dollar-box-line (1).png" alt="">Financeiro</a>
+                <a href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
+                        alt="">Configurações</a><br><br><br><br>
+                <a href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt="">Ajuda</a>
+            </div>
+        </section>
+
+        <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
+        <section class="tela-de-movimento">
+            <button popovertarget="add-movimentacao">+ Nova movimentação</button>
+
+            <section class="resumo-financeiro">
+                <section class="periodo">
+                    <button id="diario">Diário</button>
+                    <button id="mensal">Mensal</button>
+                    <button id="anual">Anual</button>
+                    <p>Período: Julho 2025</p>
+                </section>
+                <div>
+                    <p>Saldo Atual</p>
+                    <h2>R$ 3.200,00</h2>
+                </div>
+                <div>
+                    <p>A receber</p>
+                    <h2>R$ 1.500,00</h2>
+                </div>
+                <div>
+                    <p>A pagar</p>
+                    <h2>R$ 700,00</h2>
+                </div>
+            </section>
+        </section>
+
+        <!-- FORMULÁRIO DE MOVIMENTAÇÃO FINANCEIRA -->
+        <section popover id="add-movimentacao" class="cadastrar-container">
+            <h2>Cadastrar / Editar Movimentação</h2>
+
+            <fieldset>
+                <legend><label for="tipo">Tipo</label></legend>
+                <select id="tipo" name="tipo">
+                    <option value="">Selecione</option>
+                    <option value="recebimento">Recebimento</option>
+                    <option value="despesa">Despesa</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend><label for="descricao">Descrição</label></legend>
+                <input id="descricao" name="descricao" type="text"
+                    placeholder="Ex: Pagamento de cliente, aluguel, etc.">
+            </fieldset>
+
+            <fieldset>
+                <legend><label for="valor">Valor (R$)</label></legend>
+                <input id="valor" name="valor" type="number" step="0.01" placeholder="0,00">
+            </fieldset>
+
+            <fieldset>
+                <legend><label for="categoria">Categoria</label></legend>
+                <input id="categoria" name="categoria" type="text" placeholder="Ex: Vendas, Aluguel, Investimento">
+            </fieldset>
+
+            <fieldset>
+                <legend><label for="data">Data</label></legend>
+                <input id="data" name="data" type="date">
+            </fieldset>
+
+            <fieldset>
+                <legend><label for="status">Status</label></legend>
+                <select id="status" name="status">
+                    <option value="">Selecione</option>
+                    <option value="pago">Pago</option>
+                    <option value="pendente">Pendente</option>
+                    <option value="atrasado">Atrasado</option>
+                </select>
+            </fieldset>
+
+            <section class="acoes-formulario">
+                <button id="salvar-movimentacao">Salvar</button>
+                <button type="button" popovertarget="add-movimentacao" popovertargetaction="hide">Cancelar</button>
+            </section>
+        </section>
+
+
+        <section class="alerta-dispesa">
+            <!--SO APARECE CASO HAJA alguma dispesa prestes a vencer -->
+        </section>
+
+        <!-- TABELA DE MOVIMENTAÇÕES FINANCEIRAS -->
+        <section class="tabela-clientes">
+            <section class="relatorio">
+                <h2>Movimentações Financeiras</h2>
+                <button class="exportar">Exportar PDF</button>
+            </section>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Descrição</th>
+                        <th>Valor (R$)</th>
+                        <th>Categoria</th>
+                        <th>Data</th>
+                        <th>Status</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Exemplo de movimentação -->
+
+                    <tr>
+                        <td>Despesa</td>
+                        <td>Pagamento do aluguel</td>
+                        <td>800,00</td>
+                        <td>Aluguel</td>
+                        <td>10/07/2025</td>
+                        <td>Pendente</td>
+                        <td>
+                            <button popovertarget="add-movimentacao">Editar ou excluir</button>
+
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </section>
+</body>
+
+</html>
