@@ -9,6 +9,8 @@
     <!--CSS-->
     <link rel="stylesheet" href="./site/styles/header.css">
     <link rel="stylesheet" href="./site/styles/footer.css">
+    <link rel="stylesheet" href="./site/styles/mainInicio.css">
+    <link rel="stylesheet" href="./site/styles/menu.css">
     <title>VionManager - início</title>
 </head>
 
@@ -20,17 +22,38 @@
 
                 <img src="./site/images/VionManager_logo.jpg" alt="Logo da vionmanager">
 
-                <nav class="links">
-                    <a href="#">Início</a>
-                    <a href="./site/pages/detalhes.html">Detalhes</a>
-                    <a href="./site/pages/servicos.html">Serviços</a>
-                    <a href="./site/pages/contato.html">Contato</a>
-                </nav>
-                <div class="login-cadastro">
-                    <a href="./site/pages/login.html">Login</a> /
-                    <a href="./site/pages/cadastro.html">Cadastro</a>
+                <section class="menu-normal">
+                    <nav class="links">
+                        <a href="#">Início</a>
+                        <a href="./site/pages/detalhes.html">Detalhes</a>
+                        <a href="./site/pages/servicos.html">Serviços</a>
+                        <a href="./site/pages/contato.html">Contato</a>
+                    </nav>
+                    <div class="login-cadastro">
+                        <a href="./site/pages/login.html">Login</a> /
+                        <a href="./site/pages/cadastro.html">Cadastro</a>
+                    </div>
+                </section>
+
+                <div class="menu-hamburguer">
+                    <!--icone do menu-->
+                    <i onclick="toggleMenu()" class="ri-menu-3-line"></i>
+                </div>
+
+                <div class="menu-popover" id="menu-popover">
+                    <nav class="links">
+                        <a href="#">Início</a>
+                        <a href="./site/pages/detalhes.html">Detalhes</a>
+                        <a href="./site/pages/servicos.html">Serviços</a>
+                        <a href="./site/pages/contato.html">Contato</a>
+                    </nav>
+                    <div class="login-cadastro">
+                        <a href="./site/pages/login.html">Login</a> /
+                        <a href="./site/pages/cadastro.html">Cadastro</a>
+                    </div>
                 </div>
             </section>
+
 
             <!--APRESENTAÇÃO DO CABEÇALHO-->
             <section class="apresentacao">
@@ -45,8 +68,11 @@
                 </div>
 
                 <!--FRASE DE APRESENTAÇÃO-->
-                <h2>Seu negócio no controle, sua rotina mais leve</h2>
-                <p>Gerencie vendas, finanças, clientes e mais — tudo em um só lugar.</p>
+
+                <section class="frase-apresentacao">
+                    <h2>Seu negócio no controle, sua rotina mais leve</h2>
+                    <p>Gerencie vendas, finanças, clientes e mais — tudo em um só lugar.</p>
+                </section>
             </section>
         </header>
         <main>
@@ -171,7 +197,7 @@
 
                 <section class="redes-container">
 
-                    
+
                     <a href="https://www.instagram.com/dev_by_dani/" target="_blank">
                         <!--icone instagran-->
                         <i class="ri-instagram-line"></i>
@@ -191,8 +217,10 @@
             <p>&copy; <span id="current-year"></span> VionManager / VIonTech. Todos os direitos reservados.</p>
             <script>//data do ano
                 document.getElementById('current-year').textContent = new Date().getFullYear();
+
             </script>
         </section>
+        <script src="./site/scripts/menutoggle.js"></script>
     </section>
 </body>
 

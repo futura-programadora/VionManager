@@ -1,0 +1,88 @@
+@charset "UTF-8";
+
+:root {
+    --branco: #FFFFFF;
+    --preto: #000000;
+    --cinza-claro: #D9D9D9;
+    --branco-rosado: #F2F2F2;
+    --grafite: #333333;
+    --roxo-claro: #EFD4FF;
+    --roxo-logo: #AFA4CF;
+    --roxo-escuro: #340C5B;
+    --roxo-medio: #7663AD;
+    --roxo: #5A2E8C;
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+
+    & a {
+        text-decoration: none;
+    }
+}
+
+.menu-popover {
+    display: none;
+}
+
+.menu-hamburguer {
+    display: none;
+}
+
+.menu-normal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 150px;
+}
+
+
+/*RESPONSIVIDADE*/
+
+@media (max-width: 800px) {
+
+    .menu-normal {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 150px;
+    }
+
+    .menu-hamburguer {
+        display: flex;
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    .menu-popover {
+        display: none;
+    }
+
+    .menu-popover.show {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 80%;
+        background-color: var(--roxo-claro);
+        position: absolute;
+        top: 80px;
+        right: 0;
+        padding: 20px;
+        border-radius: 8px;
+        z-index: 1000;
+        color: var(--branco);
+        border: 1px solid var(--grafite);
+        text-align: center;
+
+        & nav {
+            margin-bottom: 20px;
+        }
+    }
+
+
+    .menu-normal {
+        display: none;
+    }
+}

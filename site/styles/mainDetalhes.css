@@ -1,0 +1,14 @@
+@charset "UTF-8";
+
+:root {
+    --branco: #FFFFFF;
+    --preto: #000000;
+    --cinza-claro: #D9D9D9;
+    --branco-rosado: #F2F2F2;
+    --grafite: #333333;
+    --roxo-claro: #EFD4FF;
+    --roxo-logo: #AFA4CF;
+    --roxo-escuro: #340C5B;
+    --roxo-medio: #7663AD;
+    --roxo: #5A2E8C;
+}

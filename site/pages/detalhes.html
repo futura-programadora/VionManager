@@ -9,6 +9,7 @@
     <!--CSS-->
     <link rel="stylesheet" href="../styles/header.css">
     <link rel="stylesheet" href="../styles/footer.css">
+    <link rel="stylesheet" href="../styles/menu.css">
     <title>VionManager - Detalhes</title>
 </head>
 
@@ -19,15 +20,35 @@
             <!--TOPO DO CABEÇALHO-->
             <section class="top-header">
                 <img src="../images/VionManager_logo.jpg" alt="Logo da vionmanager">
-                <nav class="links">
-                    <a href="../../index.html">Início</a>
-                    <a href="#">Detalhes</a>
-                    <a href="../pages/servicos.html">Serviços</a>
-                    <a href="../pages/contato.html">Contato</a>
-                </nav>
-                <div class="login-cadastro">
-                    <a href="../pages/login.html">Login</a> /
-                    <a href="../pages/cadastro.html">Cadastro</a>
+                <section class="menu-normal">
+                    <nav class="links">
+                        <a href="../../index.html">Início</a>
+                        <a href="../pages/detalhes.html">Detalhes</a>
+                        <a href="../pages/servicos.html">Serviços</a>
+                        <a href="../pages/contato.html">Contato</a>
+                    </nav>
+                    <div class="login-cadastro">
+                        <a href="../pages/login.html">Login</a> /
+                        <a href="../pages/cadastro.html">Cadastro</a>
+                    </div>
+                </section>
+
+                <div class="menu-hamburguer">
+                    <!--icone do menu-->
+                    <i onclick="toggleMenu()" class="ri-menu-3-line"></i>
+                </div>
+
+                <div class="menu-popover" id="menu-popover">
+                    <nav class="links">
+                        <a href="../../index.html">Início</a>
+                        <a href="../pages/detalhes.html">Detalhes</a>
+                        <a href="../pages/servicos.html">Serviços</a>
+                        <a href="../pages/contato.html">Contato</a>
+                    </nav>
+                    <div class="login-cadastro">
+                        <a href="../pages/login.html">Login</a> /
+                        <a href="../pages/cadastro.html">Cadastro</a>
+                    </div>
                 </div>
             </section><br><br>
         </header>
@@ -169,7 +190,7 @@
                 <h2>Você também pode gostar</h2>
 
                 <section class="sujestoes-container">
-                    
+
                     <a href="https://futura-programadora.github.io/VionTech-ofc/" target="_blank">
                         <img src="" alt="imagem logo correspondente da empresa VionTech">
                         <p>Sistemas e automações - SoftHouse</p>
@@ -230,6 +251,7 @@
                 document.getElementById('current-year').textContent = new Date().getFullYear();
             </script>
         </section>
+        <script src="../scripts/menutoggle.js"></script>
     </section>
 </body>
 
