@@ -23,11 +23,15 @@
     }
 }
 
+header {
+    background-color: var(--roxo-claro);
+}
 
 .apresentacao {
     background-color: var(--roxo-claro);
     display: flex;
-    flex-wrap: wrap;
+    max-width: 80%;
+    margin: auto;  
     justify-content: space-between;
     align-items: center;
     padding: 10px 30px 150px 30px;
@@ -153,9 +157,10 @@
 }
 
 .card-funcionalidade {
-    background-color: white;
+    background-color: #F8F7F7;
     padding: 20px;
     margin: 15px;
+    margin-bottom: 30px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     transition: transform 0.2s ease;
@@ -174,16 +179,72 @@
 }
 
 /*DEMONSTRAÇÃO VISUAL*/
+.video-container {
+    background-color: var(--roxo-medio);
+    padding: 20px;
+    text-align: center;
+    color: var(--branco);
+
+    & video {
+        width: 100%;
+        max-width: 1000px;
+        height: auto;
+        border-radius: 5px;
+        margin-top: 20px;
+    }
+}
 
 /*FUNCIONALIDADES PRINCIPAIS*/
+.funcionalidades-principais img{
+    width: 70px;
+    margin-bottom: -15px;
+    margin-left: 10px;
+}
 
 
+.funcionalidades-principais > h2 {
+    text-align: center;
+    font-family: serif;
+    margin-bottom: 20px;
+    margin: 20px 0px;
+}
 
+.diferenciais-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 20px;
+
+
+}
+
+.diferencial {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--branco);
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+    text-align: left;
+    font-family: serif;
+
+    & img {
+        width: 50px;
+        margin-bottom: 10px;
+    }
+
+    & p {
+        margin-bottom: 10px;
+        margin-left: 10px;
+    }
+}
 
 
 /*RESPONSIVIDADE*/
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
     .card-action {
         margin: auto;
     }
@@ -191,6 +252,10 @@
     .frase-apresentacao {
         margin: auto;
         text-align: center;
+    }
+
+    .apresentacao {
+        flex-wrap: wrap;
     }
 
 }
