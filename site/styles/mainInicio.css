@@ -30,7 +30,7 @@
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 30px 60px 30px;
+    padding: 10px 30px 150px 30px;
     gap: 20px;
 }
 
@@ -56,6 +56,9 @@
 
 .apresentacao .frase-inicial {
     margin-bottom: 40px;
+    border: 1px solid var(--grafite);
+    padding: 20px 0px;
+
 }
 
 .apresentacao .frase-inicial>img {
@@ -83,12 +86,96 @@
     padding: 30px 20px;
     text-align: right;
     font-size: 20px;
+
+    & h2,
+    p {
+        font-family: serif;
+    }
 }
 
 
+/*SOBRE A VIONMANAGER*/
+.sobre-vionmanager-container {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 75%;
+    margin: auto;
+    padding: 40px;
+    border: 1px solid var(--grafite);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    margin-top: -50px;
+    /*sobre o item sem alterar o resto*/
+    background-color: var(--branco);
+
+    & div>h2,
+    p {
+        font-family: serif;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    & div.sobre {
+        padding: 10px 15px;
+    }
+
+    .descricao-equipe {
+        color: var(--roxo);
+        margin-bottom: 20px;
+    }
+
+    & a {
+        margin-bottom: -20px;
+        text-decoration: none;
+        color: var(--roxo);
+        margin-left: auto;
+    }
+
+}
+
+.circulo {
+    background-color: var(--roxo-claro);
+    margin-top: -30px;
+    margin-left: -30px;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+}
 
 
+/*CARDS DE FUNCIONALIDADES*/
 
+.funcionalidades-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card-funcionalidade {
+    background-color: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+    text-align: center;
+    font-family: serif;
+
+    & img {
+        width: 50px;
+    }
+
+    .bold {
+        font-weight: bold;
+        margin-bottom: 15px;
+
+    }
+}
+
+/*DEMONSTRAÇÃO VISUAL*/
+
+/*FUNCIONALIDADES PRINCIPAIS*/
 
 
 
