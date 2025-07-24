@@ -12,3 +12,305 @@
     --roxo-medio: #7663AD;
     --roxo: #5A2E8C;
 }
+
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+
+    & a {
+        text-decoration: none;
+    }
+}
+
+
+/*DETALHES SOBRE O VIONMANAGER*/
+.parte-tutorial {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: 10px;
+}
+
+.parte-tutorial > img {
+    width: 70px;
+    margin-bottom: -20px;
+    margin-left: 10px;
+}
+
+.parte-tutorial > h2 {
+    background-color: var(--branco);
+    text-align: center;
+    border: 1px solid var(--grafite);
+    font-size: 20px;
+    width: 80%;
+    margin: auto;
+    margin-bottom: 40px;
+    margin-top: -70px;
+    padding: 40px 10px;
+    font-family: serif;
+    color: var(--roxo);
+    border-radius: 5px;
+}
+
+.cards-tutorial {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+.cards-tutorial > div > p {
+    margin-top: auto;
+}
+
+.cards-tutorial div > img {
+    width: 100%;
+    height: 80%; /* Define altura para preencher o div */
+    object-fit: cover; /* Faz a imagem se ajustar preenchendo o espaço */
+    border-radius: 10px;
+    background-color: #5A2E8C;
+    display: block; /* Remove espaços em branco indesejados */
+    margin-bottom: 10px;
+}
+
+
+.cards-tutorial > div {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: var(--branco);
+    height: 300px;
+    padding: 20px;
+    margin: 15px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+    text-align: center;
+}
+
+
+#baixar-tutorial-completo {
+    background-color: var(--roxo);
+    color: var(--branco);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: auto;
+}
+
+#baixar-tutorial-completo:hover {
+    background-color: var(--roxo-medio);
+}
+
+/*SOBRE OS PLANOS*/
+.planos-principais {
+    background-color: var(--roxo-medio);
+    color: var(--branco);
+    text-align: center;
+    padding: 30px 20px;
+    padding-bottom: 100px;
+}
+
+.cards-planos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 30px 20px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.plano {
+    display: flex;
+    background-color: #340c5b5e;
+    flex-direction: column;
+    position: relative;
+    border: 1px solid var(--branco);
+    padding: 20px;
+    text-align: left;
+    border-radius: 5px;
+
+    & .valor {
+        font-size: 24px;
+        margin-bottom: 20px;
+        margin: 10px 0px;
+        text-align: left;
+        border-bottom: dashed;
+    }
+
+    & p {
+        margin-bottom: 30px;
+        text-align: center;
+        margin: 20px 10px;
+        font-weight: bold;
+    }
+
+    & ul {
+        text-align: left;
+        list-style-type: none;
+        margin-left: 10px;
+        
+    }
+
+    & a {
+        background-color: var(--roxo-escuro);
+        color: var(--branco);
+        margin: auto;
+        padding: 10px 30px;
+        border-radius: 5px;
+    }
+
+    & a:hover {
+        background-color: var(--roxo);
+    }
+}
+
+/*SERVIÇOS PERSONALIZADOS*/
+
+.servicos-personalizados {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 75%;
+    margin: auto;
+    padding: 40px;
+    border: 1px solid var(--grafite);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    margin-top: -50px;
+    background-color: var(--branco);
+    margin-bottom: 40px;
+    
+
+    & h2,
+    p {
+        font-family: serif;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    & h2 {
+        color: var(--roxo-escuro
+        );
+    }
+
+    & p {
+        font-size: 18px;
+    }
+
+    & a {
+        margin-bottom: -20px;
+        text-decoration: none;
+        color: var(--roxo);
+        margin-left: auto;
+    }
+}
+
+.recomendacoes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    border: 1px solid var(--grafite);
+    padding: 40px;
+    margin-bottom: 30px;
+}
+
+.recomendacao {
+    border-left: 8px solid rgba(128, 128, 128, 0.51);
+    margin: 20px 0px;
+    padding: 20px;
+
+    & h2{
+        margin-bottom: 10px;
+    }
+}
+
+.recomendacao ul {
+    list-style-type: none;
+}
+
+/*EMPRESAS PARCEIRAS*/
+.empresas-parceiras {
+    background-color: var(--roxo-claro);
+    text-align: center;
+    padding: 20px 10px;
+    margin: auto;
+
+    & h2 {
+        color: var(--roxo-escuro);
+        margin-bottom: 20px;
+        font-family: serif;
+    }
+    
+}
+
+.empresas-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    margin: auto;
+    margin-bottom: 40px;
+    gap: 20px;
+
+    & img {
+        background-color: var(--roxo-escuro);
+        max-width: 200px;
+        height: auto;
+        
+    }
+}
+
+
+/*OUTRAS SUJESTÕES*/
+.voce-pode-gostar {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--roxo-logo);
+    padding-bottom: 10px;
+    margin: auto;
+}
+
+.voce-pode-gostar > h2 {
+    width: 75%;
+    margin: auto;
+    padding: 40px;
+    border: 1px solid var(--grafite);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    margin-top: -50px;
+    background-color: var(--branco);
+    margin-bottom: 40px;
+    text-align: center;
+    font-family: serif;
+    font-size: 24px;
+    color: var(--roxo-escuro);
+}
+
+.sujestoes-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0px 20px;
+    margin: auto;
+    margin-bottom: 25px;
+
+    & a {
+        background-color: var(--branco);
+        padding: 10px;
+        border-radius: 5px;
+        width: 150px;
+        margin: auto;
+
+        & img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            
+        }
+    }
+}
