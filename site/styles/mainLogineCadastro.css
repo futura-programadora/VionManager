@@ -12,3 +12,149 @@
     --roxo-medio: #7663AD;
     --roxo: #5A2E8C;
 }
+
+* {
+    padding: 0px;
+    margin: 0px;
+
+}
+
+a {
+    color: var(--branco);
+    text-decoration: none;
+}
+
+
+.container, body, html {
+    display: flex;/*ja centralizou o container*/
+    flex-direction: column;
+    background-attachment: fixed;   
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background: linear-gradient(to right, var(--preto), var(--roxo-escuro),var(--roxo) );
+    height: 100vh;
+    
+    min-height: 100%;
+    width: 100%;
+}
+
+/*FORMULARIO*/
+form {
+    
+    margin: auto;
+    background-color: #09090967;
+    width: 500px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+form > img {
+    border-radius: 50%;
+    width: 80px;
+    margin-bottom: 25px;
+}
+
+.login-ou-cadastro {
+    padding: 10px 0px;
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: space-around;
+    border-bottom: 1px solid var(--branco);
+
+    & a[href="#"] {
+        background-color: #ffffff5c;
+        padding: 10px ;
+        border-radius: 5px;
+    }
+}
+
+fieldset {
+    background-color: #33333372;
+    text-align: left;
+    padding: 0px 10px;
+    border-radius: 5px;
+    color: var(--branco);
+    margin: 20px 10px;
+
+    & legend {
+        padding: 0px 5px;
+    }
+}
+
+input {
+    background-color: #00000000;
+    width: 100%;
+    border: none;
+    height: 20px;
+    margin: 5px;
+    color: var(--branco);
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--cinza); /* ou mantenha igual ao padrão */
+    box-shadow: none;
+}
+
+/*CADASTRO*/
+select {
+    width: 90%;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.checkbox-area {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Espaço entre o checkbox e o texto */
+    margin: 15px 0;
+    color: var(--branco); /* ou a cor que quiser para o texto */
+    font-size: 0.9rem;
+}
+
+.checkbox-area input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--roxo); /* opcional, define a cor de destaque do checkbox */
+    cursor: pointer;
+}
+
+.checkbox-area label {
+    cursor: pointer;
+    user-select: none;
+}
+
+.botao-e-voltar {
+    display: flex;
+    flex-direction: column;
+
+    & button {
+        padding: 10px  5px;
+        border-radius: 5px;
+        margin: 10px 0px;
+        background-color: var(--preto);
+        border: none;
+        color: var(--branco);
+        font-weight: 600;
+    }
+
+    & button:hover {
+        background-color: #333333;
+    }
+
+    & a {
+        background-color: rgba(255, 192, 203, 0.175);
+        border-radius: 5px;
+        padding: 5px;
+    }
+}
+
+
+@media (max-width: 500px) {
+    form {
+        width: 90%;
+        margin: 5px;
+    }
+}

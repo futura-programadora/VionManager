@@ -4,6 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--CSS-->
+    <link rel="stylesheet" href="../styles/mainLogineCadastro.css">
     <title>VionManager - Cadastro</title>
 </head>
 
@@ -92,20 +95,26 @@
                     <input type="text" name="cep" id="cep">
                 </fieldset><br>
 
-                <!--ACEITAÇÃO DOS TERMOS E POLITICA DE PRIVACIDADE-->
-                <input type="checkbox" name="aceitarTermos" id="aceitarTermos">
+                <section class="checkbox-area">
+                    <!--ACEITAÇÃO DOS TERMOS E POLITICA DE PRIVACIDADE-->
+                    <input type="checkbox" name="aceitarTermos" id="aceitarTermos">
+                    <label for="aceitarTermos">Aceito os <a href="./termos-de-uso.html">Termos de uso</a>  e a <a href="./politica-de-privacidade.html">Politica de privacidade</a>!</label><br>
+                </section>
 
-                <label for="aceitarTermos">Aceito os <a href="./termos-de-uso.html">Termos de uso</a>  e a <a href="./politica-de-privacidade.html">Politica de privacidade</a>!</label><br>
+                <section class="checkbox-area">
+                    <!--AUTORIZAÇÃO DE RECOMENDAÇÃO DA TELA PRINCIPAL-->
+                    <input type="checkbox" name="recomendarEmpresa" id="recomendarEmpresa">
+                    <label for="recomendarEmpresa">Podemos recomendar sua empresa na tela principal do nosso site?</label>
+                </section>
 
-                <!--AUTORIZAÇÃO DE RECOMENDAÇÃO DA TELA PRINCIPAL-->
-                <input type="checkbox" name="recomendarEmpresa" id="recomendarEmpresa">
-
-                <label for="recomendarEmpresa">Podemos recomendar sua empresa na tela principal do nosso site?</label>
+                <section class="botao-e-voltar">
+                    <button class="cadastrar">Cadastrar</button>
+                    <a href="../../index.html">- Voltar </a>
+                </section>
             </form>
 
 
-            <button class="cadastrar">Cadastrar</button>
-            <a href="../../index.html">- Voltar </a>
+            
 
         </form>
     </section>

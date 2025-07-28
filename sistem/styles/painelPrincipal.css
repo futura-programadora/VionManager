@@ -14,54 +14,219 @@
 }
 
 * {
-    padding: 0px;
-    margin: 0px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
 
-    font-family: serif;
-    
+body {
+    background-color: var(--branco-rosado);
 }
 
 .pagina {
     text-align: center;
     font-size: 16px;
     color: gray;
-    padding: 10px 0px;
+    padding: 10px 0;
 }
-
-/*Parte onde ficara as duas partiçoes da tela esquerda e direito*/
 
 .tela-de-movimento {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    align-items: center;
-    background-color: rgb(255, 216, 223);
     padding: 10px;
 }
 
 .particao1 {
-    width: 70%;
+    width: 65%;
 }
 
 .dados-resumidos {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 10px;
+}
 
-    & div {
-        display: flex;
-        flex-direction: column;
-        position: relative;
-        background-color: var(--branco);
+.dado {
+    background-color: var(--branco);
+    flex: 1 1 200px;
+    padding: 10px;
+    border-radius: 5px;
+    min-width: 200px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.dado h2 {
+    margin-top: auto;
+}
+
+/* TABELA */
+
+.tabela-completa {
+    background-color: var(--branco);
+    border-radius: 5px;
+    margin: 20px 5px 5px 5px;
+    padding: 20px;
+}
+
+.tabela-compras {
+    overflow-x: auto;
+}
+
+.tabela-compras table {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+}
+
+.tabela-compras th,
+.tabela-compras td {
+    padding: 12px 15px;
+    text-align: left;
+    border: none;
+}
+
+.cabecalho-tabela th {
+    background-color: var(--roxo-claro);
+    color: var(--preto);
+    font-weight: bold;
+    border: none;
+}
+
+.linhas-zebradas tr:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+.linhas-zebradas tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.linhas-zebradas tr:hover {
+    background-color: #e2e2e2;
+    transition: background-color 0.2s ease;
+}
+
+/* RELATÓRIO */
+
+.relatorio {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.relatorio h2 {
+    font-size: medium;
+    font-weight: bold;
+}
+
+.relatorio button {
+    background-color: var(--roxo-escuro);
+    padding: 8px;
+    color: var(--branco);
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+}
+
+.relatorio button:hover {
+    background-color: var(--roxo);
+    cursor: pointer;
+}
+
+/* DESPESAS */
+
+.despesas-container {
+    width: 100%;
+    background-color: var(--roxo-claro);
+    max-width: 600px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+
+    & h2 {
+        padding: 20px 10px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+}
+
+.despesas-resumo {
+    background-color: var(--roxo-claro);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 8px;
+    height: 250px;
+    border-radius: 5px;
+    overflow-y: auto;
+
+}
+
+.despesa {
+    background-color: var(--branco);
+    border-radius: 0px;
+    padding: 10px;
+    margin-bottom: 5px;
+    word-wrap: break-word;
+}
+
+.despesa p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* LADO DIREITO */
+
+.particao2 {
+    display: flex;
+    flex-direction: column;
+    width: 32%;
+    margin-left: 5px;
+}
+
+/*ESTOQUE*/
+.estoque-resumo {
+    background-color: var(--branco);
+    width: 100%;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    padding: 10px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 5px;
+    height: 300px;
+
+    & .estoque-em-falta {
         padding: 10px;
-        width: 200px;
-        height: 100px;
-        border: 1px solid rgb(86, 86, 86);
+        border: 1px solid gray;
         border-radius: 5px;
+    }
+}
 
-        & h2 {
-            margin-top: auto;
-        }
+.em-falta-titulo {
+    padding: 10px;
+    margin-bottom: 5px;
+    border: none;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 1000px) {
+    .particao1 {
+        width: 100%;
     }
 
+    .particao2 {
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    
 }
