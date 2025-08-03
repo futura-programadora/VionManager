@@ -75,6 +75,7 @@ body {
     border-radius: 5px;
     margin: 20px 5px 5px 5px;
     padding: 20px;
+    max-height: 500px;
 }
 
 .tabela-compras {
@@ -119,6 +120,7 @@ body {
 .relatorio {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     margin-bottom: 20px;
 }
 

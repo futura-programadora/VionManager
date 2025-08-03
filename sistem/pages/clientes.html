@@ -7,6 +7,7 @@
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
 
     <!--CSS-->
+    <link rel="stylesheet" href="../styles/clientes.css">
     <link rel="stylesheet" href="../styles/menu.css">
     <title>VionManager - Clientes</title>
 </head>
@@ -33,10 +34,10 @@
 
             
         </section>
-
+        <h2 class="pagina">Clientes</h2>
         <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
         <section class="tela-de-movimento">
-            <h2 class="pagina">Clientes</h2>
+            
             <section class="container-filtro-add">
                 <section class="filtro-container">
                     <h2>filtrar clientes</h2>
@@ -76,38 +77,41 @@
                 <button id="cadastrar-cliente">Cadastrar Cliente</button>
             </section>
 
-            <section class="tabela-clientes">
+            <section class="tabela-completa">
                 <section class="relatorio">
                     <h2>Clientes</h2>
                     <button class="exportar">Exportar PDF</button>
                 </section>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>ID Cliente</th>
-                            <th>CPF do Cliente</th>
-                            <th>Nome do Cliente</th>
-                            <th>Email do Cliente</th>
-                            <th>Telefone</th>
-                            <th>Compras</th>
-                            <th>Data de Cadastro</th>
-                            <th>Ações</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>001</td>
-                            <td>123.456.789-00</td>
-                            <td>João da Silva</td>
-                            <td>joao@gmail.com</td>
-                            <td>(11) 95118-2656</td>
-                            <td>3</td>
-                            <td>16/07/2025</td>
-                            <td>Editar / Excluir</td>
-                        </tr>
-                        <!-- Outras linhas podem ser adicionadas aqui -->
-                    </tbody>
-                </table>
+                <section class="tabela-clientes">
+                    <table>
+                        <thead class="cabecalho-tabela">
+                            <tr>
+                                <th>ID Cliente</th>
+                                <th>CPF do Cliente</th>
+                                <th>Nome do Cliente</th>
+                                <th>Email do Cliente</th>
+                                <th>Telefone</th>
+                                <th>Compras</th>
+                                <th>Data de Cadastro</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody class="linhas-zebradas">
+                            <tr>
+                                <td>001</td>
+                                <td>123.456.789-00</td>
+                                <td>João da Silva</td>
+                                <td>joao@gmail.com</td>
+                                <td>(11) 95118-2656</td>
+                                <td>3</td>
+                                <td>16/07/2025</td>
+                                <td>Editar / Excluir</td>
+                            </tr>
+                            
+                            <!-- Outras linhas podem ser adicionadas aqui -->
+                        </tbody>
+                    </table>
+                </section>
 
 
             </section>
