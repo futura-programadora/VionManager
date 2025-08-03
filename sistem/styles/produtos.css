@@ -12,3 +12,94 @@
     --roxo-medio: #7663AD;
     --roxo: #5A2E8C;
 }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: var(--branco-rosado);
+}
+
+.tela-de-movimento {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 10px;
+    
+}
+
+.pagina {
+    text-align: center;
+    font-size: 16px;
+    color: gray;
+    padding: 10px 0;
+}
+
+/*tabela*/
+.relatorio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.relatorio h2 {
+    font-size: medium;
+    font-weight: bold;
+}
+
+.tabela-completa {
+    background-color: var(--branco);
+    border-radius: 5px;
+    margin: 20px 5px 5px 5px;
+    padding: 20px;
+    width: 100%;
+    max-height: 500px;
+}
+
+
+.tabela-produtos {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--cinza-claro);
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.tabela-produtos table {
+    min-width: 900px; /* força scroll horizontal se a tela for menor */
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+.tabela-produtos th,
+.tabela-produtos td {
+    padding: 12px 15px;
+    text-align: left;
+    border: none;
+}
+
+.cabecalho-tabela th {
+    background-color: var(--roxo-claro);
+    color: var(--preto);
+    font-weight: bold;
+    border: none;
+}
+
+.linhas-zebradas tr:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+.linhas-zebradas tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.linhas-zebradas tr:hover {
+    background-color: #e2e2e2;
+    transition: background-color 0.2s ease;
+}

@@ -7,6 +7,9 @@
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
 
     <!--CSS-->
+    <link rel="stylesheet" href="../styles/filtro.css">
+    <link rel="stylesheet" href="../styles/produtos.css">
+    <link rel="stylesheet" href="../styles/popover.css">
     <link rel="stylesheet" href="../styles/menu.css">
     <title>VionManager - Produtos</title>
 </head>
@@ -33,10 +36,10 @@
 
             
         </section>
-
+        <h2 class="pagina">Produtos e serviços</h2>
         <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
         <section class="tela-de-movimento">
-            <h2 class="pagina">Produtos e serviços</h2>
+            
             <!-- Filtro -->
             <section class="container-filtro-add">
                 <section class="filtro-container">
@@ -118,7 +121,6 @@
 
                 <fieldset>
                     <legend>Ações</legend>
-                    <button type="button">Editar</button>
                     <button type="button">Excluir</button>
                 </fieldset>
 
@@ -130,43 +132,42 @@
             </section>
 
             <!-- TABELA DE PRODUTOS/SERVIÇOS -->
-            <section class="tabela-clientes">
+            <section class="tabela-completa">
                 <section class="relatorio">
-                    <h2>Produtos / Serviços Cadastrados</h2>
+                    <h2>Produtos / Serviços</h2>
                     <button class="exportar">Exportar PDF</button>
                 </section>
 
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Nome</th>
-                            <th>Tipo</th>
-                            <th>Categoria</th>
-                            <th>Preço (R$)</th>
-                            <th>Estoque Atual</th>
-                            <th>Estoque Mínimo</th>
-                            <th>Status</th>
-                            <th>Ações</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <!-- Exemplo de item -->
-                        <tr>
-                            <td>Camisa Polo</td>
-                            <td>Produto</td>
-                            <td>Roupas</td>
-                            <td>89,90</td>
-                            <td>15</td>
-                            <td>5</td>
-                            <td>Disponível</td>
-                            <td>
-                                <button popovertarget="add-produto-servico">Editar ou excluir</button>
-                                
-                            </td>
-                        </tr>
-                        <!-- Outras linhas com JS ou backend -->
-                    </tbody>
-                </table>
+                <section class="tabela-produtos">
+                    <table>
+                        <thead class="cabecalho-tabela">
+                            <tr>
+                                <th>Nome</th>
+                                <th>Tipo</th>
+                                <th>Categoria</th>
+                                <th>Preço (R$)</th>
+                                <th>Estoque Atual</th>
+                                <th>Estoque Mínimo</th>
+                                <th>Status</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Exemplo de item -->
+                            <tr>
+                                <td>Camisa Polo</td>
+                                <td>Produto</td>
+                                <td>Roupas</td>
+                                <td>89,90</td>
+                                <td>15</td>
+                                <td>5</td>
+                                <td>Disponível</td>
+                                <td>Editar / Excluir</td>
+                            </tr>
+                            <!-- Outras linhas com JS ou backend -->
+                        </tbody>
+                    </table>
+                </section>
             </section>
 
 

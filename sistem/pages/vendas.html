@@ -7,6 +7,9 @@
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
 
     <!--CSS-->
+    <link rel="stylesheet" href="../styles/vendas.css">
+    <link rel="stylesheet" href="../styles/popover.css">
+    <link rel="stylesheet" href="../styles/filtro.css">
     <link rel="stylesheet" href="../styles/menu.css">
     <title>VionManager - Vendas</title>
 </head>
@@ -32,10 +35,10 @@
             </section>
 
         </section>
-
+        <h2 class="pagina">Vendas</h2>
         <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
         <section class="tela-de-movimento">
-            <h2 class="pagina">Vendas</h2>
+            
             <!--Filtro-->
             <section class="container-filtro-add">
                 <section class="filtro-container">
@@ -108,36 +111,40 @@
             </section>
 
             <!--TABELA SOBRE AS VENDAS -->
-            <section class="tabela-clientes">
+            <section class="tabela-completa">
                 <section class="relatorio">
                     <h2>Registros de vendas</h2>
                     <button class="exportar">Exportar PDF</button>
                 </section>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>ID Compra</th>
-                            <th>CPF do Cliente</th>
-                            <th>Nome do Cliente</th>
-                            <th>Email do Cliente</th>
-                            <th>Telefone</th>
-                            <th>Compras</th>
-                            <th>Data de Cadastro</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>001</td>
-                            <td>123.456.789-00</td>
-                            <td>João da Silva</td>
-                            <td>joao@gmail.com</td>
-                            <td>(11) 95118-2656</td>
-                            <td>3</td>
-                            <td>16/07/2025</td>
-                        </tr>
-                        <!-- Outras linhas podem ser adicionadas aqui -->
-                    </tbody>
-                </table>
+                <section class="tabela-vendas">
+                    <table>
+                        <thead class="cabecalho-tabela">
+                            <tr>
+                                <th>ID Compra</th>
+                                <th>CPF do Cliente</th>
+                                <th>Nome do Cliente</th>
+                                <th>Email do Cliente</th>
+                                <th>Telefone</th>
+                                <th>Compras</th>
+                                <th>Valor total</th>
+                                <th>Data de Cadastro</th>
+                            </tr>
+                        </thead>
+                        <tbody class="linhas-zebradas">
+                            <tr>
+                                <td>001</td>
+                                <td>123.456.789-00</td>
+                                <td>João da Silva</td>
+                                <td>joao@gmail.com</td>
+                                <td>(11) 95118-2656</td>
+                                <td>3</td>
+                                <td>R$ 340,00</td>
+                                <td>16/07/2025</td>
+                            </tr>
+                            <!-- Outras linhas podem ser adicionadas aqui -->
+                        </tbody>
+                    </table>
+                </section>
 
 
             </section>
