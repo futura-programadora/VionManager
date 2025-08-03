@@ -103,3 +103,19 @@ body {
     background-color: #e2e2e2;
     transition: background-color 0.2s ease;
 }
+
+/*ALERTAS*/
+
+.alerta-estoque {
+    margin: 10px;
+    background-color: rgba(255, 0, 0, 0.384);
+    color: rgb(172, 0, 0);
+    padding: 20px 15px;
+    border-left: 5px solid rgb(172, 0, 0);
+    width: 100%;
+
+    & h2 {
+         font-size: 20px;
+         text-wrap: bold;
+    }
+}

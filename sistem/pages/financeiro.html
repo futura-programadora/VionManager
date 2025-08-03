@@ -7,6 +7,8 @@
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
 
     <!--CSS-->
+    <link rel="stylesheet" href="../styles/popover.css">
+    <link rel="stylesheet" href="../styles/financeiro.css">
     <link rel="stylesheet" href="../styles/menu.css">
     <title>VionManager - Financeiro</title>
 </head>
@@ -41,119 +43,116 @@
 
             <section class="resumo-financeiro">
                 <section class="periodo">
-                    <button id="diario">Diário</button>
-                    <button id="mensal">Mensal</button>
-                    <button id="anual">Anual</button>
+                    <section class="escolher-periodo">
+                        <button id="diario">Diário</button>
+                        <button id="mensal">Mensal</button>
+                        <button id="anual">Anual</button>
+                    </section>
                     <p>Período: Julho 2025</p>
                 </section>
-                <div>
-                    <p>Saldo Atual</p>
-                    <h2>R$ 3.200,00</h2>
-                </div>
-                <div>
-                    <p>A receber</p>
-                    <h2>R$ 1.500,00</h2>
-                </div>
-                <div>
-                    <p>A pagar</p>
-                    <h2>R$ 700,00</h2>
-                </div>
+                <section class="valores-financeiro">
+                    <div class="valor1">
+                        <p>Saldo Atual</p>
+                        <h2>R$ 3.200,00</h2>
+                    </div>
+                    <div class="valor2">
+                        <p>A receber</p>
+                        <h2>R$ 1.500,00</h2>
+                    </div>
+                    <div class="valor3">
+                        <p>A pagar</p>
+                        <h2>R$ 700,00</h2>
+                    </div>
+                </section>
             </section>
 
 
         </section>
 
-        <!-- FORMULÁRIO DE MOVIMENTAÇÃO FINANCEIRA -->
-        <section popover id="add-movimentacao" class="cadastrar-container">
-            <h2>Cadastrar / Editar Movimentação</h2>
-
-            <fieldset>
-                <legend><label for="tipo">Tipo</label></legend>
-                <select id="tipo" name="tipo">
-                    <option value="">Selecione</option>
-                    <option value="recebimento">Recebimento</option>
-                    <option value="despesa">Despesa</option>
-                </select>
-            </fieldset>
-
-            <fieldset>
-                <legend><label for="descricao">Descrição</label></legend>
-                <input id="descricao" name="descricao" type="text"
-                    placeholder="Ex: Pagamento de cliente, aluguel, etc.">
-            </fieldset>
-
-            <fieldset>
-                <legend><label for="valor">Valor (R$)</label></legend>
-                <input id="valor" name="valor" type="number" step="0.01" placeholder="0,00">
-            </fieldset>
-
-            <fieldset>
-                <legend><label for="categoria">Categoria</label></legend>
-                <input id="categoria" name="categoria" type="text" placeholder="Ex: Vendas, Aluguel, Investimento">
-            </fieldset>
-
-            <fieldset>
-                <legend><label for="data">Data</label></legend>
-                <input id="data" name="data" type="date">
-            </fieldset>
-
-            <fieldset>
-                <legend><label for="status">Status</label></legend>
-                <select id="status" name="status">
-                    <option value="">Selecione</option>
-                    <option value="pago">Pago</option>
-                    <option value="pendente">Pendente</option>
-                    <option value="atrasado">Atrasado</option>
-                </select>
-            </fieldset>
-
-            <section class="acoes-formulario">
-                <button id="salvar-movimentacao">Salvar</button>
-                <button type="button" popovertarget="add-movimentacao" popovertargetaction="hide">Cancelar</button>
+        <section class="tela-de-movimento">
+            <!-- FORMULÁRIO DE MOVIMENTAÇÃO FINANCEIRA -->
+            <section popover id="add-movimentacao" class="cadastrar-container">
+                <h2>Cadastrar / Editar Movimentação</h2>
+                <fieldset>
+                    <legend><label for="tipo">Tipo</label></legend>
+                    <select id="tipo" name="tipo">
+                        <option value="">Selecione</option>
+                        <option value="recebimento">Recebimento</option>
+                        <option value="despesa">Despesa</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend><label for="descricao">Descrição</label></legend>
+                    <input id="descricao" name="descricao" type="text"
+                        placeholder="Ex: Pagamento de cliente, aluguel, etc.">
+                </fieldset>
+                <fieldset>
+                    <legend><label for="valor">Valor (R$)</label></legend>
+                    <input id="valor" name="valor" type="number" step="0.01" placeholder="0,00">
+                </fieldset>
+                <fieldset>
+                    <legend><label for="categoria">Categoria</label></legend>
+                    <input id="categoria" name="categoria" type="text" placeholder="Ex: Vendas, Aluguel, Investimento">
+                </fieldset>
+                <fieldset>
+                    <legend><label for="data">Data</label></legend>
+                    <input id="data" name="data" type="date">
+                </fieldset>
+                <fieldset>
+                    <legend><label for="status">Status</label></legend>
+                    <select id="status" name="status">
+                        <option value="">Selecione</option>
+                        <option value="pago">Pago</option>
+                        <option value="pendente">Pendente</option>
+                        <option value="atrasado">Atrasado</option>
+                    </select>
+                </fieldset>
+                <section class="acoes-formulario">
+                    <button id="salvar-movimentacao">Salvar</button>
+                    <button type="button" popovertarget="add-movimentacao" popovertargetaction="hide">Cancelar</button>
+                </section>
             </section>
-        </section>
-
-
-        <section class="alerta-dispesa">
-            <!--SO APARECE CASO HAJA alguma dispesa prestes a vencer -->
-        </section>
-
-        <!-- TABELA DE MOVIMENTAÇÕES FINANCEIRAS -->
-        <section class="tabela-clientes">
-            <section class="relatorio">
-                <h2>Movimentações Financeiras</h2>
-                <button class="exportar">Exportar PDF</button>
+            <section class="alerta-dispesa">
+                <!--SO APARECE CASO HAJA alguma dispesa prestes a vencer -->
+                <h2>Atenção!</h2>
+                <p>Você tem contas a pagar vencendo nos proximos 3 dias.</p>
             </section>
-
-            <table>
-                <thead>
-                    <tr>
-                        <th>Tipo</th>
-                        <th>Descrição</th>
-                        <th>Valor (R$)</th>
-                        <th>Categoria</th>
-                        <th>Data</th>
-                        <th>Status</th>
-                        <th>Ações</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <!-- Exemplo de movimentação -->
-
-                    <tr>
-                        <td>Despesa</td>
-                        <td>Pagamento do aluguel</td>
-                        <td>800,00</td>
-                        <td>Aluguel</td>
-                        <td>10/07/2025</td>
-                        <td>Pendente</td>
-                        <td>
-                            <button popovertarget="add-movimentacao">Editar ou excluir</button>
-
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
+            <!-- TABELA DE MOVIMENTAÇÕES FINANCEIRAS -->
+            <section class="tabela-completa">
+                <section class="relatorio">
+                    <h2>Movimentações Financeiras</h2>
+                    <button class="exportar">Exportar PDF</button>
+                </section>
+                <section class="tabela-financeiro">
+                    <table>
+                        <thead class="cabecalho-tabela">
+                            <tr>
+                                <th>Tipo</th>
+                                <th>Descrição</th>
+                                <th>Valor (R$)</th>
+                                <th>Categoria</th>
+                                <th>Data</th>
+                                <th>Status</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody class="linhas-zebradas">
+                            <!-- Exemplo de movimentação -->
+                            <tr>
+                                <td>Despesa</td>
+                                <td>Pagamento do aluguel</td>
+                                <td>800,00</td>
+                                <td>Aluguel</td>
+                                <td>10/07/2025</td>
+                                <td>Pendente</td>
+                                <td>
+                                    Editar / Excluir
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </section>
         </section>
 
     </section>
