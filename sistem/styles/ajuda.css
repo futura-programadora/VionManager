@@ -1,0 +1,96 @@
+@charset "UTF-8";
+
+:root {
+    --branco: #FFFFFF;
+    --preto: #000000;
+    --cinza-claro: #D9D9D9;
+    --branco-rosado: #F2F2F2;
+    --grafite: #333333;
+    --roxo-claro: #EFD4FF;
+    --roxo-logo: #AFA4CF;
+    --roxo-escuro: #340C5B;
+    --roxo-medio: #7663AD;
+    --roxo: #5A2E8C;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: var(--branco-rosado);
+}
+
+.tela-de-movimento {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    
+}
+
+.pagina {
+    text-align: center;
+    font-size: 16px;
+    color: gray;
+    padding: 10px 0;
+}
+
+.barra-de-pesquisa {
+    width: 100%;
+    background-color: var(--branco);
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0px;
+
+    & input {
+        width: 100%;
+        border: none;
+        outline: none; /* Remove qualquer contorno ao focar */
+    }
+
+    & input:focus {
+        border: none;
+        outline: none; /* Garante remoção do contorno */
+    }
+}
+
+.categorias-de-ajuda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0px;
+    
+    & section {
+        flex: 1 1 200px;
+        background-color: var(--branco);
+        padding: 20px 25px;
+        margin: 10px 0px;
+        border-radius: 5px;
+        
+        & h2 {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+    }
+}
+
+.perguntas-frequentes {
+    width: 100%;
+    background-color: var(--branco);
+    padding: 20px 25px;
+    border-radius: 5px;
+}
+
+.perguntas-frequentes > details > p {
+    margin: 10px 0px;
+    color: var(--roxo);
+}
+
+.perguntas-frequentes > details {
+    margin: 10px 0px;
+}
