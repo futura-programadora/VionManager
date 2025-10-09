@@ -62,19 +62,19 @@
                 <!--TUTORIAL DE USABILIDADE-->
                 <section class="cards-tutorial">
                     <div>
-                        <img class="img-tutorial" src="../images/VionManager_logo.jpg" alt="Tutorial imagem">
+                        <img class="img-tutorial" src="../images/cadastro.png" alt="Tutorial imagem">
                         <p class="oque-fazer">Cadastro e escolha do plano</p>
                     </div>
                     <div>
-                       <img class="img-tutorial" src="../images/VionManager_logo.jpg" alt="Tutorial imagem">
+                       <img class="img-tutorial" src="../images/configuracoes.png" alt="Tutorial imagem">
                         <p class="oque-fazer">Configurações iniciais</p>
                     </div>
                     <div>
-                        <img class="img-tutorial" src="../images/VionManager_logo.jpg" alt="Tutorial imagem">
+                        <img class="img-tutorial" src="../images/servicos-add.png" alt="Tutorial imagem">
                         <p class="oque-fazer">Cadastro de produtos</p>
                     </div>
                     <div>
-                        <img class="img-tutorial" src="../images/VionManager_logo.jpg" alt="Tutorial imagem">
+                        <img class="img-tutorial" src="../images/painel-inicial.png" alt="Tutorial imagem">
                         <p class="oque-fazer">Administração do estoque</p>
                     </div>
                 </section>
@@ -82,6 +82,17 @@
                 
 
                 <button id="baixar-tutorial-completo">Tutorial Completo</button>
+
+                <script>
+                document.getElementById('baixar-tutorial-completo').addEventListener('click', function() {
+                    const link = document.createElement('a');
+                    link.href = '../tutorial/tutorial-VionManager.pdf';
+                    link.download = 'tutorial-VionManager.pdf'; // nome do arquivo ao baixar
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                });
+                </script>
 
                 <img src="../images/pixil-frame-0.png" alt="mascote">
             </section>
@@ -162,16 +173,7 @@
 
                 <section class="empresas-container">
                     <div>
-                        <img src="../images/VionManager_logo.jpg" alt="imagem da empresa correspondente">
-                    </div>
-                    <div>
-                        <img src="../images/VionManager_logo.jpg" alt="imagem da empresa correspondente">
-                    </div>
-                    <div>
-                        <img src="../images/VionManager_logo.jpg" alt="imagem da empresa correspondente">
-                    </div>
-                    <div>
-                        <img src="../images/VionManager_logo.jpg" alt="imagem da empresa correspondente">
+                        <img src="../images/viontech.jpg" alt="imagem da empresa correspondente">
                     </div>
                 </section><br><br>
 
@@ -185,11 +187,11 @@
                 <section class="sujestoes-container">
 
                     <a href="https://futura-programadora.github.io/VionTech-ofc/" target="_blank">
-                        <img src="../images/VionManager_logo.jpg" alt="imagem logo correspondente da empresa VionTech">
+                        <img title="Logo da empresa VionTech" src="../images/viontech.jpg" alt="imagem logo correspondente da empresa VionTech">
                         <p>Sistemas e automações - SoftHouse</p>
                     </a>
                     <a href="">
-                        <img src="../images/VionManager_logo.jpg" alt="imagem logo correspondente da tecnologia ZapOrça">
+                        <img title="Logo da tecnologia ZapOrça" src="../images/zaporca.png" alt="imagem logo correspondente da tecnologia ZapOrça">
                         <p>Gerenciador de produtos no whatsApp</p>
                     </a>
                     
