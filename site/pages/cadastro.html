@@ -4,120 +4,184 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!--CSS-->
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles/mainLogineCadastro.css">
     <title>VionManager - Cadastro</title>
 </head>
 
 <body>
     <section class="container">
-        <form action="" class="cadastro">
-            <!--NAVEGAÇÃO DE LOGIN E CADASTRO-->
-            <img src="../images/VionManager_logo.jpg" alt="">
-            <div class="login-ou-cadastro">
-                <a href="./login.html">Login</a>
-                <a href="#">Cadastro</a>
-            </div><br>
+        <aside class="painel-acesso">
+            <a href="../../index.html">
+                <img src="../images/VionManager_logo.jpg" alt="Logo VionManager">
+            </a>
+            <div>
+                <h1>Comece com o plano que cabe no seu momento.</h1>
+                <p>Teste de 7 dias, plano mensal ou anual — com as mesmas funções do sistema.</p>
+            </div>
+            <p>VionManager / VionTech</p>
+        </aside>
 
-            <!--FORMULARIO DE CADASTRO-->
-            <form >
-                <!--PLANOS-->
-                <select name="planos" id="planos" class="planos" required>
-                    <option value="">Selecione um plano</option>
-                    <option value="plano_gratuito">Teste de 7 dias </option>
-                    <option value="plano_mensal">Plano mensal - R$ 49</option>
-                    <option value="plano_anual">Plano Anual - R$ 480</option>
-                </select>
+        <section class="area-form">
+            <form action="" class="cadastro" id="form-cadastro">
+                <img src="../images/VionManager_logo.jpg" alt="">
+                <div class="login-ou-cadastro">
+                    <a href="./login.html">Login</a>
+                    <a href="#">Cadastro</a>
+                </div>
 
-                <fieldset>
-                    <legend>
-                        <label for="nomeEmpresa">Nome da Empresa / profissão</label>
-                    </legend>
-                    <input type="text" name="nomeEmpresa" id="nomeEmpresa">
-                </fieldset>
+                <ol class="etapas-cadastro" aria-label="Etapas do cadastro">
+                    <li class="ativa" data-etapa-indicador="1"><span>1</span> Plano</li>
+                    <li data-etapa-indicador="2"><span>2</span> Empresa</li>
+                    <li data-etapa-indicador="3"><span>3</span> Endereço</li>
+                    <li data-etapa-indicador="4"><span>4</span> Confirmação</li>
+                </ol>
 
-                <fieldset>
-                    <legend>
-                        <label for="CNPJ">CNPJ / CPF (MEI)</label>
-                    </legend>
-                    <input type="number" name="CNPJ" id="CNPJ" minlength="11" maxlength="14">
-                </fieldset>
+                    <section class="etapa-cadastro" data-etapa="1">
+                        <p class="kicker-etapa">Etapa 1 de 4</p>
+                        <h2>Escolha o plano</h2>
+                        <p class="ajuda-etapa">O teste libera as mesmas funções dos planos pagos.</p>
 
-                <fieldset>
-                    <legend>
-                        <label for="responsavel">Nome do Responsavel</label>
-                    </legend>
-                    <input type="text" name="responsavel" id="responsavel">
-                </fieldset><br>
+                        <select name="planos" id="planos" class="planos" required>
+                            <option value="">Selecione um plano</option>
+                            <option value="plano_gratuito">Teste de 7 dias </option>
+                            <option value="plano_mensal">Plano mensal - R$ 49</option>
+                            <option value="plano_anual">Plano Anual - R$ 480</option>
+                        </select>
 
-                <!--TIPO DE ENDEREÇO-->
-                <select name="" id="">
-                    <option value="">tipo de endereço</option>
-                    <option value="Digital">Sem local físico</option>
-                    <option value="Fisico">Físico</option>
-                </select>
+                        <div class="planos-opcoes" role="radiogroup" aria-labelledby="planos">
+                            <button type="button" class="plano-opcao" data-plano="plano_gratuito">
+                                <strong>Teste de 7 dias</strong>
+                                <span>R$ 0,0</span>
+                            </button>
+                            <button type="button" class="plano-opcao" data-plano="plano_mensal">
+                                <strong>Plano mensal</strong>
+                                <span>R$ 49</span>
+                            </button>
+                            <button type="button" class="plano-opcao" data-plano="plano_anual">
+                                <strong>Plano anual</strong>
+                                <span>R$ 480</span>
+                            </button>
+                        </div>
+                    </section>
 
-                <fieldset>
-                    <legend>
-                        <label for="rua">Rua</label>
-                    </legend>
-                    <input type="text" name="rua" id="rua">
-                </fieldset>
-                <fieldset>
-                    <legend>
-                        <label for="numero">Número</label>
-                    </legend>
-                    <input type="text" name="numero" id="numero">
-                </fieldset>
-                <fieldset>
-                    <legend>
-                        <label for="bairro">Bairro</label>
-                    </legend>
-                    <input type="text" name="bairro" id="bairro">
-                </fieldset>
-                <fieldset>
-                    <legend>
-                        <label for="cidade">Cidade</label>
-                    </legend>
-                    <input type="text" name="cidade" id="cidade">
-                </fieldset>
-                <fieldset>
-                    <legend>
-                        <label for="estado">Estado</label>
-                    </legend>
-                    <input type="text" name="estado" id="estado">
-                </fieldset>
-                <fieldset>
-                    <legend>
-                        <label for="cep">CEP</label>
-                    </legend>
-                    <input type="text" name="cep" id="cep">
-                </fieldset><br>
+                    <section class="etapa-cadastro" data-etapa="2" hidden>
+                        <p class="kicker-etapa">Etapa 2 de 4</p>
+                        <h2>Dados da empresa</h2>
+                        <p class="ajuda-etapa">Informe quem vai usar o VionManager no dia a dia.</p>
 
-                <section class="checkbox-area">
-                    <!--ACEITAÇÃO DOS TERMOS E POLITICA DE PRIVACIDADE-->
-                    <input type="checkbox" name="aceitarTermos" id="aceitarTermos">
-                    <label for="aceitarTermos">Aceito os <a href="./termos-de-uso.html">Termos de uso</a>  e a <a href="./politica-de-privacidade.html">Politica de privacidade</a>!</label><br>
-                </section>
+                        <fieldset>
+                            <legend>
+                                <label for="nomeEmpresa">Nome da Empresa / profissão</label>
+                            </legend>
+                            <input type="text" name="nomeEmpresa" id="nomeEmpresa">
+                        </fieldset>
 
-                <section class="checkbox-area">
-                    <!--AUTORIZAÇÃO DE RECOMENDAÇÃO DA TELA PRINCIPAL-->
-                    <input type="checkbox" name="recomendarEmpresa" id="recomendarEmpresa">
-                    <label for="recomendarEmpresa">Podemos recomendar sua empresa na tela principal do nosso site?</label>
-                </section>
+                        <fieldset>
+                            <legend>
+                                <label for="CNPJ">CNPJ / CPF (MEI)</label>
+                            </legend>
+                            <input type="number" name="CNPJ" id="CNPJ" minlength="11" maxlength="14">
+                        </fieldset>
 
-                <section class="botao-e-voltar">
-                    <button class="cadastrar">Cadastrar</button>
-                    <a href="../../index.html">- Voltar </a>
-                </section>
+                        <fieldset>
+                            <legend>
+                                <label for="responsavel">Nome do Responsavel</label>
+                            </legend>
+                            <input type="text" name="responsavel" id="responsavel">
+                        </fieldset>
+                    </section>
+
+                    <section class="etapa-cadastro" data-etapa="3" hidden>
+                        <p class="kicker-etapa">Etapa 3 de 4</p>
+                        <h2>Endereço</h2>
+                        <p class="ajuda-etapa">Se o negócio for só digital, escolha essa opção e siga em frente.</p>
+
+                        <select name="" id="">
+                            <option value="">tipo de endereço</option>
+                            <option value="Digital">Sem local físico</option>
+                            <option value="Fisico">Físico</option>
+                        </select>
+
+                        <div class="endereco-grid">
+                            <fieldset>
+                                <legend>
+                                    <label for="rua">Rua</label>
+                                </legend>
+                                <input type="text" name="rua" id="rua">
+                            </fieldset>
+                            <fieldset>
+                                <legend>
+                                    <label for="numero">Número</label>
+                                </legend>
+                                <input type="text" name="numero" id="numero">
+                            </fieldset>
+                            <fieldset>
+                                <legend>
+                                    <label for="bairro">Bairro</label>
+                                </legend>
+                                <input type="text" name="bairro" id="bairro">
+                            </fieldset>
+                            <fieldset>
+                                <legend>
+                                    <label for="cidade">Cidade</label>
+                                </legend>
+                                <input type="text" name="cidade" id="cidade">
+                            </fieldset>
+                            <fieldset>
+                                <legend>
+                                    <label for="estado">Estado</label>
+                                </legend>
+                                <input type="text" name="estado" id="estado">
+                            </fieldset>
+                            <fieldset>
+                                <legend>
+                                    <label for="cep">CEP</label>
+                                </legend>
+                                <input type="text" name="cep" id="cep">
+                            </fieldset>
+                        </div>
+                    </section>
+
+                    <section class="etapa-cadastro" data-etapa="4" hidden>
+                        <p class="kicker-etapa">Etapa 4 de 4</p>
+                        <h2>Confirmação</h2>
+                        <p class="ajuda-etapa">Revise o combinado e conclua o cadastro.</p>
+
+                        <dl class="resumo-cadastro" id="resumo-cadastro"></dl>
+
+                        <section class="checkbox-area">
+                            <input type="checkbox" name="aceitarTermos" id="aceitarTermos">
+                            <label for="aceitarTermos">Aceito os <a href="./termos-de-uso.html">Termos de uso</a> e a <a href="./politica-de-privacidade.html">Politica de privacidade</a>!</label>
+                        </section>
+
+                        <section class="checkbox-area">
+                            <input type="checkbox" name="recomendarEmpresa" id="recomendarEmpresa">
+                            <label for="recomendarEmpresa">Podemos recomendar sua empresa na tela principal do nosso site?</label>
+                        </section>
+                    </section>
+
+                    <p class="erro-etapa" id="erro-etapa" hidden></p>
+
+                    <section class="navegacao-etapas">
+                        <button type="button" class="voltar-etapa" id="voltar-etapa" hidden>Voltar</button>
+                        <button type="button" class="avancar-etapa" id="avancar-etapa">Continuar</button>
+                        <button class="cadastrar" id="cadastrar" hidden>Cadastrar</button>
+                    </section>
+
+                    <section class="botao-e-voltar">
+                        <a href="../../index.html">Voltar ao site</a>
+                    </section>
             </form>
-
-
-            
-
-        </form>
+        </section>
     </section>
+    <script src="../scripts/cadastro.js"></script>
 </body>
 
 </html>

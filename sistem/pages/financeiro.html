@@ -4,9 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-
-    <!--CSS-->
     <link rel="stylesheet" href="../styles/popover.css">
     <link rel="stylesheet" href="../styles/financeiro.css">
     <link rel="stylesheet" href="../styles/menu.css">
@@ -14,63 +19,94 @@
 </head>
 
 <body>
-    <section class="container">
-
-        <!--MENU FIXO-->
-        <section class="menu">
+    <aside class="menu">
+        <a class="marca" href="../pages/painelPrincipal.html">
             <img id="vionmanager" src="../images/VionManager_logo.jpg" alt="logo vionManager">
+            <div>
+                <strong>VionManager</strong>
+                <span>Operação</span>
+            </div>
+        </a>
+        <nav class="menu-normal">
+            <a title="Painel Principal" href="../pages/painelPrincipal.html"><i class="ri-dashboard-line"></i><span>Painel</span></a>
+            <a title="Clientes" href="../pages/clientes.html"><i class="ri-user-search-line"></i><span>Clientes</span></a>
+            <a title="Vendas" href="../pages/vendas.html"><i class="ri-shopping-cart-2-line"></i><span>Vendas</span></a>
+            <a title="Produtos e Serviços" href="../pages/produtos.html"><i class="ri-archive-line"></i><span>Produtos</span></a>
+            <a class="ativo" title="Financeiro" href="#"><i class="ri-money-dollar-box-line"></i><span>Financeiro</span></a>
+        </nav>
+        <div class="menu-rodape">
+            <a title="Configurações" href="../pages/configuracoes.html"><i class="ri-settings-3-line"></i><span>Configurações</span></a>
+            <a title="Ajuda" href="../pages/ajuda.html"><i class="ri-question-line"></i><span>Ajuda</span></a>
+            <a class="sair" title="Sair" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i><span>Sair</span></a>
+        </div>
+    </aside>
 
+    <div class="app">
+        <header class="topo-app">
+            <div>
+                <p class="kicker">Caixa e compromissos</p>
+                <h1 class="pagina">Financeiro</h1>
+                <p class="subtitulo">Saldo, valores a receber e contas a pagar no período.</p>
+            </div>
+            <div class="topo-acoes">
+                <button popovertarget="add-movimentacao">+ Nova movimentação</button>
+            </div>
+            <a class="sair-movel" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i>Sair</a>
+        </header>
 
-            <section class="menu-normal">
-                <a title="Painel Principal" href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
-                        alt=""></a>
-                <a title="Clientes" href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt=""></a>
-                <a title="Vendas" href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt=""></a>
-                <a title="Produtos e Serviços" href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt=""></a>
-                <a title="Financeiro" href="#"><img src="../images/icons/money-dollar-box-line (1).png" alt=""></a>
-                <a title="Configurações" href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
-                        alt=""></a><br><br><br>
-                <a title="Ajuda" href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt=""></a><br>
-            </section>
-
-        </section>
-
-        <h2 class="pagina">Financeiro</h2>
-
-        <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
         <section class="tela-de-movimento">
-            <button popovertarget="add-movimentacao">+ Nova movimentação</button>
-
-            <section class="resumo-financeiro">
-                <section class="periodo">
-                    <section class="escolher-periodo">
-                        <button id="diario">Diário</button>
-                        <button id="mensal">Mensal</button>
-                        <button id="anual">Anual</button>
+            <section class="resumo-financeiro painel-viz" data-viz="financeiro">
+                <div>
+                    <section class="periodo">
+                        <section class="escolher-periodo">
+                            <button id="diario">Diário</button>
+                            <button id="mensal" class="ativo">Mensal</button>
+                            <button id="anual">Anual</button>
+                        </section>
+                        <p>Período: Julho 2025</p>
                     </section>
-                    <p>Período: Julho 2025</p>
-                </section>
-                <section class="valores-financeiro">
-                    <div class="valor1">
-                        <p>Saldo Atual</p>
-                        <h2>R$ 3.200,00</h2>
+                    <section class="valores-financeiro">
+                        <div class="valor1">
+                            <p>Saldo Atual</p>
+                            <h2 data-kpi="saldo">R$ 3.200,00</h2>
+                        </div>
+                        <div class="valor2">
+                            <p>A receber</p>
+                            <h2 data-kpi="receber">R$ 1.500,00</h2>
+                        </div>
+                        <div class="valor3">
+                            <p>A pagar</p>
+                            <h2 data-kpi="pagar">R$ 700,00</h2>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="composicao-financeira">
+                    <header>
+                        <h2>Composição do período</h2>
+                        <span class="legenda">Saldo, a receber e a pagar</span>
+                    </header>
+                    <div class="vazio" data-vazio hidden>
+                        <strong>Sem valores no período</strong>
+                        <p>Quando houver saldo ou compromissos, a faixa mostra a composição.</p>
                     </div>
-                    <div class="valor2">
-                        <p>A receber</p>
-                        <h2>R$ 1.500,00</h2>
+                    <div data-conteudo>
+                        <div class="barra-composta" aria-hidden="true">
+                            <span data-fatia style="background:#4c2d78"></span>
+                            <span data-fatia style="background:#2c6b5a"></span>
+                            <span data-fatia style="background:#8f3d4c"></span>
+                        </div>
+                        <ul class="lista-legenda">
+                            <li><i style="background:#4c2d78"></i><span>Saldo Atual</span><strong data-legenda="saldo">R$ 3.200,00</strong></li>
+                            <li><i style="background:#2c6b5a"></i><span>A receber</span><strong data-legenda="receber">R$ 1.500,00</strong></li>
+                            <li><i style="background:#8f3d4c"></i><span>A pagar</span><strong data-legenda="pagar">R$ 700,00</strong></li>
+                        </ul>
                     </div>
-                    <div class="valor3">
-                        <p>A pagar</p>
-                        <h2>R$ 700,00</h2>
-                    </div>
-                </section>
+                </div>
             </section>
-
-
         </section>
 
         <section class="tela-de-movimento">
-            <!-- FORMULÁRIO DE MOVIMENTAÇÃO FINANCEIRA -->
             <section popover id="add-movimentacao" class="cadastrar-container">
                 <h2>Cadastrar / Editar Movimentação</h2>
                 <fieldset>
@@ -83,8 +119,7 @@
                 </fieldset>
                 <fieldset>
                     <legend><label for="descricao">Descrição</label></legend>
-                    <input id="descricao" name="descricao" type="text"
-                        placeholder="Ex: Pagamento de cliente, aluguel, etc.">
+                    <input id="descricao" name="descricao" type="text" placeholder="Ex: Pagamento de cliente, aluguel, etc.">
                 </fieldset>
                 <fieldset>
                     <legend><label for="valor">Valor (R$)</label></legend>
@@ -109,15 +144,17 @@
                 </fieldset>
                 <section class="acoes-formulario">
                     <button id="salvar-movimentacao">Salvar</button>
-                    <button type="button" popovertarget="add-movimentacao" popovertargetaction="hide">Cancelar</button>
+                    <button type="button" class="btn-secundario" popovertarget="add-movimentacao" popovertargetaction="hide">Cancelar</button>
                 </section>
             </section>
+
             <section class="alerta-dispesa">
-                <!--SO APARECE CASO HAJA alguma dispesa prestes a vencer -->
-                <h2>Atenção!</h2>
-                <p>Você tem contas a pagar vencendo nos proximos 3 dias.</p>
+                <div>
+                    <h2>Atenção!</h2>
+                    <p>Você tem contas a pagar vencendo nos proximos 3 dias.</p>
+                </div>
             </section>
-            <!-- TABELA DE MOVIMENTAÇÕES FINANCEIRAS -->
+
             <section class="tabela-completa">
                 <section class="relatorio">
                     <h2>Movimentações Financeiras</h2>
@@ -137,25 +174,30 @@
                             </tr>
                         </thead>
                         <tbody class="linhas-zebradas">
-                            <!-- Exemplo de movimentação -->
                             <tr>
                                 <td>Despesa</td>
                                 <td>Pagamento do aluguel</td>
                                 <td>800,00</td>
                                 <td>Aluguel</td>
                                 <td>10/07/2025</td>
-                                <td>Pendente</td>
-                                <td>
-                                    Editar / Excluir
-                                </td>
+                                <td><span class="badge badge-alerta">Pendente</span></td>
+                                <td class="acoes-linha">Editar / Excluir</td>
                             </tr>
                         </tbody>
                     </table>
                 </section>
             </section>
         </section>
+    </div>
 
-    </section>
+    <nav class="nav-movel" aria-label="Navegação principal">
+        <a href="../pages/painelPrincipal.html"><i class="ri-dashboard-line"></i>Painel</a>
+        <a href="../pages/clientes.html"><i class="ri-user-search-line"></i>Clientes</a>
+        <a href="../pages/vendas.html"><i class="ri-shopping-cart-2-line"></i>Vendas</a>
+        <a href="../pages/produtos.html"><i class="ri-archive-line"></i>Estoque</a>
+        <a class="ativo" href="#"><i class="ri-money-dollar-box-line"></i>Caixa</a>
+    </nav>
+    <script src="../scripts/app.js"></script>
 </body>
 
 </html>

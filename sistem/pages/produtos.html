@@ -4,9 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-
-    <!--CSS-->
     <link rel="stylesheet" href="../styles/filtro.css">
     <link rel="stylesheet" href="../styles/produtos.css">
     <link rel="stylesheet" href="../styles/popover.css">
@@ -15,32 +20,39 @@
 </head>
 
 <body>
-    <section class="container">
-
-        <!--MENU FIXO-->
-        <section class="menu">
+    <aside class="menu">
+        <a class="marca" href="../pages/painelPrincipal.html">
             <img id="vionmanager" src="../images/VionManager_logo.jpg" alt="logo vionManager">
+            <div>
+                <strong>VionManager</strong>
+                <span>Operação</span>
+            </div>
+        </a>
+        <nav class="menu-normal">
+            <a title="Painel Principal" href="../pages/painelPrincipal.html"><i class="ri-dashboard-line"></i><span>Painel</span></a>
+            <a title="Clientes" href="../pages/clientes.html"><i class="ri-user-search-line"></i><span>Clientes</span></a>
+            <a title="Vendas" href="../pages/vendas.html"><i class="ri-shopping-cart-2-line"></i><span>Vendas</span></a>
+            <a class="ativo" title="Produtos e Serviços" href="#"><i class="ri-archive-line"></i><span>Produtos</span></a>
+            <a title="Financeiro" href="../pages/financeiro.html"><i class="ri-money-dollar-box-line"></i><span>Financeiro</span></a>
+        </nav>
+        <div class="menu-rodape">
+            <a title="Configurações" href="../pages/configuracoes.html"><i class="ri-settings-3-line"></i><span>Configurações</span></a>
+            <a title="Ajuda" href="../pages/ajuda.html"><i class="ri-question-line"></i><span>Ajuda</span></a>
+            <a class="sair" title="Sair" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i><span>Sair</span></a>
+        </div>
+    </aside>
 
+    <div class="app">
+        <header class="topo-app">
+            <div>
+                <p class="kicker">Catálogo e estoque</p>
+                <h1 class="pagina">Produtos e serviços</h1>
+                <p class="subtitulo">Preço, categoria e o quanto ainda resta em estoque.</p>
+            </div>
+            <a class="sair-movel" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i>Sair</a>
+        </header>
 
-            <section class="menu-normal">
-                <a title="Painel Principal" href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
-                        alt=""></a>
-                <a title="Clientes" href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt=""></a>
-                <a title="Vendas" href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt=""></a>
-                <a title="Produtos e Serviços" href="#"><img src="../images/icons/archive-stack-fill (1).png" alt=""></a>
-                <a title="Financeiro" href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png" alt=""></a>
-                <a title="Configurações" href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
-                        alt=""></a><br><br><br>
-                <a title="Ajuda" href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt=""></a><br>
-            </section>
-
-            
-        </section>
-        <h2 class="pagina">Produtos e serviços</h2>
-        <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
         <section class="tela-de-movimento">
-            
-            <!-- Filtro -->
             <section class="container-filtro-add">
                 <section class="filtro-container">
                     <h2>Filtrar serviços ou produtos</h2>
@@ -50,36 +62,30 @@
                             <option value="produto">Produto</option>
                             <option value="servico">Serviço</option>
                         </select>
-
                         <select name="filtro-categoria" id="filtro-categoria">
                             <option value="">Categoria</option>
                             <option value="roupa">Roupa</option>
                             <option value="eletronico">Eletrônico</option>
-                            <!-- Adicione outras categorias -->
                         </select>
-
                         <select name="filtro-status" id="filtro-status">
                             <option value="">Status do estoque</option>
                             <option value="disponivel">Disponível</option>
                             <option value="esgotado">Esgotado</option>
                             <option value="baixo">Estoque Baixo</option>
                         </select>
-
                         <input type="text" name="busca-nome" id="busca-nome" placeholder="Buscar por nome">
                     </section>
                     <button id="Aplicar-button">Aplicar Filtros</button>
                 </section>
-
                 <button popovertarget="add-produto-servico">+ Novo Produto / Serviço</button>
             </section>
 
-            <!-- CADASTRAR NOVO PRODUTO/SERVIÇO -->
             <section popover id="add-produto-servico" class="cadastrar-container">
+                <h2>Produto ou serviço</h2>
                 <fieldset>
                     <legend><label for="nome-item">Nome</label></legend>
                     <input id="nome-item" name="nome-item" type="text">
                 </fieldset>
-
                 <fieldset>
                     <legend><label for="tipo-item">Tipo</label></legend>
                     <select id="tipo-item" name="tipo-item">
@@ -88,27 +94,22 @@
                         <option value="servico">Serviço</option>
                     </select>
                 </fieldset>
-
                 <fieldset>
                     <legend><label for="categoria-item">Categoria</label></legend>
                     <input id="categoria-item" name="categoria-item" type="text">
                 </fieldset>
-
                 <fieldset>
                     <legend><label for="preco-item">Preço</label></legend>
                     <input id="preco-item" name="preco-item" type="number" step="0.01">
                 </fieldset>
-
                 <fieldset>
                     <legend><label for="estoque-atual">Estoque atual</label></legend>
                     <input id="estoque-atual" name="estoque-atual" type="number">
                 </fieldset>
-
                 <fieldset>
                     <legend><label for="estoque-minimo">Estoque mínimo</label></legend>
                     <input id="estoque-minimo" name="estoque-minimo" type="number">
                 </fieldset>
-
                 <fieldset>
                     <legend><label for="status-item">Status</label></legend>
                     <select id="status-item" name="status-item">
@@ -118,28 +119,42 @@
                         <option value="baixo">Estoque Baixo</option>
                     </select>
                 </fieldset>
-
                 <fieldset>
                     <legend>Ações</legend>
                     <button type="button">Excluir</button>
                 </fieldset>
-
                 <button id="salvar-item">Salvar Produto / Serviço</button>
             </section>
 
             <section class="alerta-estoque">
-                <!--SO APARECE CASO HAJA FALTA DE ALGUM PRODUTO -->
-                <h2>Atenção!</h2>
-                <p>Alguns de seus produtos estão em falta, melhor verificar.</p>
+                <div>
+                    <h2>Atenção!</h2>
+                    <p>Alguns de seus produtos estão em falta, melhor verificar.</p>
+                </div>
             </section>
 
-            <!-- TABELA DE PRODUTOS/SERVIÇOS -->
+            <section class="painel-viz">
+                <header>
+                    <h2>Saúde do estoque</h2>
+                    <span class="legenda">Atual versus mínimo, a partir da tabela</span>
+                </header>
+                <div class="saude-estoque">
+                    <article class="item-estoque" data-estoque data-atual="15" data-minimo="5">
+                        <header>
+                            <strong>Camisa Polo</strong>
+                            <span>15 un. · mínimo 5</span>
+                        </header>
+                        <div class="medidor"><span data-medidor></span></div>
+                        <span class="badge badge-ok">Disponível</span>
+                    </article>
+                </div>
+            </section>
+
             <section class="tabela-completa">
                 <section class="relatorio">
                     <h2>Produtos / Serviços</h2>
                     <button class="exportar">Exportar PDF</button>
                 </section>
-
                 <section class="tabela-produtos">
                     <table>
                         <thead class="cabecalho-tabela">
@@ -155,7 +170,6 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <!-- Exemplo de item -->
                             <tr>
                                 <td>Camisa Polo</td>
                                 <td>Produto</td>
@@ -163,18 +177,24 @@
                                 <td>89,90</td>
                                 <td>15</td>
                                 <td>5</td>
-                                <td>Disponível</td>
-                                <td>Editar / Excluir</td>
+                                <td><span class="badge badge-ok">Disponível</span></td>
+                                <td class="acoes-linha">Editar / Excluir</td>
                             </tr>
-                            <!-- Outras linhas com JS ou backend -->
                         </tbody>
                     </table>
                 </section>
             </section>
-
-
         </section>
-    </section>
+    </div>
+
+    <nav class="nav-movel" aria-label="Navegação principal">
+        <a href="../pages/painelPrincipal.html"><i class="ri-dashboard-line"></i>Painel</a>
+        <a href="../pages/clientes.html"><i class="ri-user-search-line"></i>Clientes</a>
+        <a href="../pages/vendas.html"><i class="ri-shopping-cart-2-line"></i>Vendas</a>
+        <a class="ativo" href="#"><i class="ri-archive-line"></i>Estoque</a>
+        <a href="../pages/financeiro.html"><i class="ri-money-dollar-box-line"></i>Caixa</a>
+    </nav>
+    <script src="../scripts/app.js"></script>
 </body>
 
 </html>

@@ -3,11 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/marca.css">
     <title>VionManager - Termos de uso</title>
 </head>
 <body>
     <section class="container">
-        
+        <header>
+            <section class="top-header">
+                <a class="marca-site" href="../../index.html">
+                    <img src="../images/VionManager_logo.jpg" alt="Logo da vionmanager">
+                    <strong>VionManager</strong>
+                </a>
+                <section class="menu-normal">
+                    <nav class="links">
+                        <a href="../../index.html">Início</a>
+                        <a href="./detalhes.html">Detalhes</a>
+                        <a href="./servicos.html">Serviços</a>
+                        <a href="./contato.html">Contato</a>
+                    </nav>
+                    <div class="login-cadastro">
+                        <a href="./login.html">Login</a>
+                        <a href="./cadastro.html">Cadastro</a>
+                    </div>
+                </section>
+                <div class="menu-hamburguer">
+                    <i onclick="toggleMenu()" class="ri-menu-3-line"></i>
+                </div>
+                <div class="menu-popover" id="menu-popover">
+                    <nav class="links">
+                        <a href="../../index.html">Início</a>
+                        <a href="./detalhes.html">Detalhes</a>
+                        <a href="./servicos.html">Serviços</a>
+                        <a href="./contato.html">Contato</a>
+                    </nav>
+                    <div class="login-cadastro">
+                        <a href="./login.html">Login</a>
+                        <a href="./cadastro.html">Cadastro</a>
+                    </div>
+                </div>
+            </section>
+        </header>
+        <main class="pagina-interna">
+            <div class="cabeca-pagina">
+                <p class="kicker">Documento</p>
+                <h1>Termos de uso</h1>
+                <p>O conteúdo completo desta página ainda será publicado pela equipe VionManager.</p>
+            </div>
+            <a class="btn" href="../../index.html">Voltar ao início</a>
+        </main>
+        <footer>
+            <div>
+                <img src="../images/VionManager_logo.jpg" alt="Logo da vionmanager">
+                <p>o seu feedback é importante para a VionManager</p>
+            </div>
+            <div>
+                <p class="links-titulo">Links</p>
+                <section class="links-footer">
+                    <a href="./termos-de-uso.html" target="_blank">Termos de uso</a>
+                    <a href="./politica-de-privacidade.html" target="_blank">Política de privacidade</a>
+                    <a href="./servicos.html" target="_blank">Outros Serviços</a>
+                </section>
+            </div>
+            <div>
+                <p class="navegacao-rapida">Navegação Rápida</p>
+                <section class="navegacao-footer">
+                    <a href="../../index.html">Início</a>
+                    <a href="./detalhes.html">Detalhes</a>
+                    <a href="./servicos.html">Serviços</a>
+                    <a href="./contato.html">Contato</a>
+                </section>
+            </div>
+            <div>
+                <p class="redes-titulo">Redes Sociais</p>
+                <section class="redes-container">
+                    <a href="https://www.instagram.com/dev_by_dani/" target="_blank"><i class="ri-instagram-line"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61565021014113" target="_blank"><i class="ri-facebook-fill"></i></a>
+                    <a href="https://futura-programadora.github.io/VionTech-ofc/" target="_blank"><i class="ri-pages-fill"></i></a>
+                </section>
+            </div>
+        </footer>
+        <section class="copy">
+            <p>&copy; <span id="current-year"></span> VionManager / VIonTech. Todos os direitos reservados.</p>
+            <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
+        </section>
+        <script src="../scripts/menutoggle.js"></script>
     </section>
 </body>
 </html>

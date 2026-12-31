@@ -4,9 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-
-    <!--CSS-->
     <link rel="stylesheet" href="../styles/filtro.css">
     <link rel="stylesheet" href="../styles/popover.css">
     <link rel="stylesheet" href="../styles/clientes.css">
@@ -15,31 +20,39 @@
 </head>
 
 <body>
-    <section class="container">
-
-        <!--MENU FIXO-->
-        <section class="menu">
+    <aside class="menu">
+        <a class="marca" href="../pages/painelPrincipal.html">
             <img id="vionmanager" src="../images/VionManager_logo.jpg" alt="logo vionManager">
+            <div>
+                <strong>VionManager</strong>
+                <span>Operação</span>
+            </div>
+        </a>
+        <nav class="menu-normal">
+            <a title="Painel Principal" href="../pages/painelPrincipal.html"><i class="ri-dashboard-line"></i><span>Painel</span></a>
+            <a class="ativo" title="Clientes" href="#"><i class="ri-user-search-line"></i><span>Clientes</span></a>
+            <a title="Vendas" href="../pages/vendas.html"><i class="ri-shopping-cart-2-line"></i><span>Vendas</span></a>
+            <a title="Produtos e Serviços" href="../pages/produtos.html"><i class="ri-archive-line"></i><span>Produtos</span></a>
+            <a title="Financeiro" href="../pages/financeiro.html"><i class="ri-money-dollar-box-line"></i><span>Financeiro</span></a>
+        </nav>
+        <div class="menu-rodape">
+            <a title="Configurações" href="../pages/configuracoes.html"><i class="ri-settings-3-line"></i><span>Configurações</span></a>
+            <a title="Ajuda" href="../pages/ajuda.html"><i class="ri-question-line"></i><span>Ajuda</span></a>
+            <a class="sair" title="Sair" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i><span>Sair</span></a>
+        </div>
+    </aside>
 
+    <div class="app">
+        <header class="topo-app">
+            <div>
+                <p class="kicker">Relacionamento</p>
+                <h1 class="pagina">Clientes</h1>
+                <p class="subtitulo">Cadastro, busca e histórico de quem compra com você.</p>
+            </div>
+            <a class="sair-movel" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i>Sair</a>
+        </header>
 
-            <section class="menu-normal">
-                <a title="Painel Principal" href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
-                        alt=""></a>
-                <a title="Clientes" href="#"><img src="../images/icons/user-search-fill (1).png" alt=""></a>
-                <a title="Vendas" href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt=""></a>
-                <a title="Produtos e Serviços" href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt=""></a>
-                <a title="Financeiro" href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png" alt=""></a>
-                <a title="Configurações" href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
-                        alt=""></a><br><br><br>
-                <a title="Ajuda" href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt=""></a><br>
-            </section>
-
-            
-        </section>
-        <h2 class="pagina">Clientes</h2>
-        <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
         <section class="tela-de-movimento">
-            
             <section class="container-filtro-add">
                 <section class="filtro-container">
                     <h2>filtrar clientes</h2>
@@ -50,19 +63,16 @@
                     </section>
                     <button id="Aplicar-button">Aplicar Filtros</button>
                 </section>
-
                 <button popovertarget="add-cliente">+ Cadastrar novo cliente</button>
             </section>
 
-            <!--CADASTRAR NOVO CLIENTE TELA-->
             <section popover id="add-cliente" class="cadastrar-container">
+                <h2>Novo cliente</h2>
                 <fieldset>
-
                     <legend><label for="CPF-cliente">CPF do cliente</label></legend>
                     <input id="CPF-cliente" name="CPF-cliente" type="text">
                 </fieldset>
                 <fieldset>
-
                     <legend><label for="nome-cliente">Nome </label></legend>
                     <input id="nome-cliente" name="nome-cliente" type="text">
                 </fieldset>
@@ -71,11 +81,9 @@
                     <input id="email-cliente" name="email-cliente" type="text">
                 </fieldset>
                 <fieldset>
-
                     <legend> <label for="tel-cliente">Telefone</label></legend>
                     <input id="tel-cliente" name="tel-cliente" type="text">
                 </fieldset>
-
                 <button id="cadastrar-cliente">Cadastrar Cliente</button>
             </section>
 
@@ -107,18 +115,23 @@
                                 <td>(11) 95118-2656</td>
                                 <td>3</td>
                                 <td>16/07/2025</td>
-                                <td>Editar / Excluir</td>
+                                <td class="acoes-linha">Editar / Excluir</td>
                             </tr>
-                            
-                            <!-- Outras linhas podem ser adicionadas aqui -->
                         </tbody>
                     </table>
                 </section>
-
-
             </section>
         </section>
-    </section>
+    </div>
+
+    <nav class="nav-movel" aria-label="Navegação principal">
+        <a href="../pages/painelPrincipal.html"><i class="ri-dashboard-line"></i>Painel</a>
+        <a class="ativo" href="#"><i class="ri-user-search-line"></i>Clientes</a>
+        <a href="../pages/vendas.html"><i class="ri-shopping-cart-2-line"></i>Vendas</a>
+        <a href="../pages/produtos.html"><i class="ri-archive-line"></i>Estoque</a>
+        <a href="../pages/financeiro.html"><i class="ri-money-dollar-box-line"></i>Caixa</a>
+    </nav>
+    <script src="../scripts/app.js"></script>
 </body>
 
 </html>

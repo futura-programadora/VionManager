@@ -4,9 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-
-    <!--CSS-->
     <link rel="stylesheet" href="./site/styles/header.css">
     <link rel="stylesheet" href="./site/styles/footer.css">
     <link rel="stylesheet" href="./site/styles/mainInicio.css">
@@ -17,26 +22,26 @@
 <body>
     <section class="container">
         <header>
-            <!--TOPO DO CABEÇALHO-->
             <section class="top-header">
-
-                <img src="./site/images/VionManager_logo.jpg" alt="Logo da vionmanager">
+                <a class="marca-site" href="#">
+                    <img src="./site/images/VionManager_logo.jpg" alt="Logo da vionmanager">
+                    <strong>VionManager</strong>
+                </a>
 
                 <section class="menu-normal">
                     <nav class="links">
-                        <a href="#">Início</a>
+                        <a href="#" aria-current="page">Início</a>
                         <a href="./site/pages/detalhes.html">Detalhes</a>
                         <a href="./site/pages/servicos.html">Serviços</a>
                         <a href="./site/pages/contato.html">Contato</a>
                     </nav>
                     <div class="login-cadastro">
-                        <a href="./site/pages/login.html">Login</a> /
+                        <a href="./site/pages/login.html">Login</a>
                         <a href="./site/pages/cadastro.html">Cadastro</a>
                     </div>
                 </section>
 
                 <div class="menu-hamburguer">
-                    <!--icone do menu-->
                     <i onclick="toggleMenu()" class="ri-menu-3-line"></i>
                 </div>
 
@@ -48,124 +53,124 @@
                         <a href="./site/pages/contato.html">Contato</a>
                     </nav>
                     <div class="login-cadastro">
-                        <a href="./site/pages/login.html">Login</a> /
+                        <a href="./site/pages/login.html">Login</a>
                         <a href="./site/pages/cadastro.html">Cadastro</a>
                     </div>
                 </div>
             </section>
 
-
-            <!--APRESENTAÇÃO DO CABEÇALHO-->
             <section class="apresentacao">
-                <!--CARD DE AÇÃO PARA COMEÇAR-->
+                <section class="frase-apresentacao">
+                    <p class="kicker-site">Gestão para pequenas empresas</p>
+                    <h2>Seu negócio no controle, sua rotina mais leve</h2>
+                    <p>Gerencie vendas, finanças, clientes e mais — tudo em um só lugar.</p>
+                    <div class="hero-acoes">
+                        <a href="./site/pages/cadastro.html">Começar</a>
+                        <a class="secundario" href="./site/pages/detalhes.html">Ver detalhes</a>
+                    </div>
+                </section>
+
                 <div class="card-action">
                     <section class="frase-inicial">
-                        <!--ICONE -->
                         <img src="./site/images/icons/bar-chart-box-ai-fill (1).png" alt="">
                         <h1>Gerencie sua empresa com mais organização e segurança</h1>
                     </section>
                     <a href="./site/pages/cadastro.html">Começar</a>
+                    <div class="modulos-hero">
+                        <span><strong>Vendas</strong> pedidos e recibos</span>
+                        <span><strong>Estoque</strong> saldo e alertas</span>
+                        <span><strong>Clientes</strong> histórico de compras</span>
+                        <span><strong>Financeiro</strong> caixa do período</span>
+                    </div>
                 </div>
-
-                <!--FRASE DE APRESENTAÇÃO-->
-
-                <section class="frase-apresentacao">
-                    <h2>Seu negócio no controle, sua rotina mais leve</h2>
-                    <p>Gerencie vendas, finanças, clientes e mais — tudo em um só lugar.</p>
-                </section>
             </section>
         </header>
         <main>
-            <!--SOBRE O VIONMANAGER CARD ELEVADO-->
             <section class="sobre-vionmanager-container">
-
                 <div class="circulo"></div>
                 <div class="sobre">
+                    <p class="kicker-site">Sobre</p>
                     <h2>Sobre o VionManager</h2>
                     <p class="descricao-equipe">A equipe VionTech foi responsavel pelo desenvolvimento da
                         VIonManager</p>
+                </div>
+                <div>
                     <p>O VionManager é uma plataforma simples e completa que ajuda pequenas empresas a organizarem
                         suas vendas, finanças, estoque e clientes em um só lugar. Com uma interface intuitiva,
                         permite acompanhar o dia a dia do negócio, emitir relatórios e tomar decisões com mais
                         segurança e agilidade. Tudo isso sem complicação.</p>
-                </div>
-                <a href="./site/pages/detalhes.html">Ver Mais...</a>
-
-            </section>
-
-            <!--CARDS DE ALGUMAS DAS FUNCIONALIDADES DO SISTEMA VIONMANAGER-->
-            <section class="funcionalidades-container">
-                <div class="card-funcionalidade">
-                    <!--icone-->
-                    <img src="./site/images/icons/archive-fill (1).png" alt="">
-                    <p class="bold">Centralização das Informações</p>
-                    <p class="descricao">Tudo o que sua empresa precisa — clientes, vendas, produtos, finanças — em um
-                        único lugar.</p>
-                </div>
-                <div class="card-funcionalidade">
-                    <!--icone-->
-                    <img src="./site/images/icons/bar-chart-2-fill (1).png" alt="">
-                    <p class="bold">Gestão de Estoque Eficiente</p>
-                    <p class="descricao">Acompanhe a quantidade de produtos disponíveis e receba alertas de estoque
-                        baixo.</p>
-                </div>
-                <div class="card-funcionalidade">
-                    <!--icone-->
-                    <img src="./site/images/icons/folder-cloud-fill (1).png" alt="">
-                    <p class="bold">Histórico de Clientes e Vendas</p>
-                    <p class="descricao">Saiba exatamente o que cada cliente comprou e facilite o relacionamento e o
-                        pós-venda.</p>
-                </div>
-                <div class="card-funcionalidade">
-                    <!--icone-->
-                    <img src="./site/images/icons/chat-search-fill (1).png" alt="">
-                    <p class="bold">Acesso Fácil e Interface Intuitiva</p>
-                    <p class="descricao">Rápido de aprender, fácil de usar — ideal para quem quer agilidade sem
-                        complicação.</p>
+                    <a href="./site/pages/detalhes.html">Ver Mais...</a>
                 </div>
             </section>
 
-            <!--DEMONSTAÇÃO VISUAL-->
+            <section class="bloco-home">
+                <p class="kicker-site">O que o sistema cobre</p>
+                <h2 class="secao-titulo">Funcionalidades</h2>
+                <section class="funcionalidades-container">
+                    <div class="card-funcionalidade">
+                        <img src="./site/images/icons/archive-fill (1).png" alt="">
+                        <p class="bold">Centralização das Informações</p>
+                        <p class="descricao">Tudo o que sua empresa precisa — clientes, vendas, produtos, finanças — em um
+                            único lugar.</p>
+                    </div>
+                    <div class="card-funcionalidade">
+                        <img src="./site/images/icons/bar-chart-2-fill (1).png" alt="">
+                        <p class="bold">Gestão de Estoque Eficiente</p>
+                        <p class="descricao">Acompanhe a quantidade de produtos disponíveis e receba alertas de estoque
+                            baixo.</p>
+                    </div>
+                    <div class="card-funcionalidade">
+                        <img src="./site/images/icons/folder-cloud-fill (1).png" alt="">
+                        <p class="bold">Histórico de Clientes e Vendas</p>
+                        <p class="descricao">Saiba exatamente o que cada cliente comprou e facilite o relacionamento e o
+                            pós-venda.</p>
+                    </div>
+                    <div class="card-funcionalidade">
+                        <img src="./site/images/icons/chat-search-fill (1).png" alt="">
+                        <p class="bold">Acesso Fácil e Interface Intuitiva</p>
+                        <p class="descricao">Rápido de aprender, fácil de usar — ideal para quem quer agilidade sem
+                            complicação.</p>
+                    </div>
+                </section>
+            </section>
+
             <section class="video-container">
-                <h2>Lançamento VionManager</h2>
-                <video autoplay loop muted playsinline>
-                    <source src="./site/images/vionmanager.mp4" type="video/mp4">
-                </video>
+                <div class="video-interno">
+                    <div>
+                        <h2>Lançamento VionManager</h2>
+                        <p>Uma visão rápida do sistema em uso.</p>
+                    </div>
+                    <video autoplay loop muted playsinline>
+                        <source src="./site/images/vionmanager.mp4" type="video/mp4">
+                    </video>
+                </div>
             </section>
 
-            <!--FUNCIONALIDADE PRINCIPAIS DO SISTEMA / DIFERENCIAIS-->
-
-            
             <section class="funcionalidades-principais">
+                <p class="kicker-site">No dia a dia</p>
                 <h2>Diferenciais do VionManager</h2>
                 <section class="diferenciais-container">
                     <div class="diferencial">
-                        <!--icone-->
                         <img src="./site/images/icons/dashboard-horizontal-fill (3).png" alt="">
                         <p>Visão geral de vendas, despesas, lucros, produtos em falta e desempenho do negócio.</p>
                     </div>
                     <div class="diferencial">
-                        <!--icone-->
                         <img src="./site/images/icons/file-user-fill (1).png" alt="">
                         <p>Registro completo de clientes, com histórico de compras e dados de contato.</p>
                     </div>
                     <div class="diferencial">
-                        <!--icone-->
                         <img src="./site/images/icons/line-chart-line.png" alt="">
                         <p>Cadastro com preço, categoria e controle de estoque em tempo real.</p>
                     </div>
                     <div class="diferencial">
-                        <!--icone-->
                         <img src="./site/images/icons/money-dollar-box-fill (1).png" alt="">
                         <p>Lançamento rápido de vendas com geração de recibo simples e filtros por data ou cliente.</p>
                     </div>
                     <div class="diferencial">
-                        <!--icone-->
                         <img src="./site/images/icons/inbox-archive-fill (1).png" alt="">
                         <p>Atualização automática ao vender, alertas de estoque mínimo e ajustes manuais.</p>
                     </div>
                     <div class="diferencial">
-                        <!--icone-->
                         <img src="./site/images/icons/cloud-fill (1).png" alt="">
                         <p>Adição de logo da empresa, dados fiscais, notificações e preferências do sistema.</p>
                     </div>
@@ -175,8 +180,11 @@
         </main>
         <footer>
             <div>
-                <img src="./site/images/VionManager_logo.jpg" alt="Logo da vionmanager" alt="Logo VionManager">
+                <img src="./site/images/VionManager_logo.jpg" alt="Logo da vionmanager">
                 <p>o seu feedback é importante para a VionManager</p>
+            </div>
+            <div>
+                <p class="links-titulo">Links</p>
                 <section class="links-footer">
                     <a href="./site/pages/termos-de-uso.html" target="_blank">Termos de uso</a>
                     <a href="./site/pages/politica-de-privacidade.html" target="_blank">Política de privacidade</a>
@@ -184,10 +192,7 @@
                 </section>
             </div>
             <div>
-                <p class="navegacao-rapida">
-                    Navegação Rápida
-                </p>
-
+                <p class="navegacao-rapida">Navegação Rápida</p>
                 <section class="navegacao-footer">
                     <a href="#">Início</a>
                     <a href="./site/pages/detalhes.html">Detalhes</a>
@@ -196,23 +201,15 @@
                 </section>
             </div>
             <div>
-                <p class="redes-titulo">
-                    Redes Sociais
-                </p>
-
+                <p class="redes-titulo">Redes Sociais</p>
                 <section class="redes-container">
-
-
                     <a href="https://www.instagram.com/dev_by_dani/" target="_blank">
-                        <!--icone instagran-->
                         <i class="ri-instagram-line"></i>
                     </a>
                     <a href="https://www.facebook.com/profile.php?id=61565021014113" target="_blank">
-                        <!--icone facebook-->
                         <i class="ri-facebook-fill"></i>
                     </a>
                     <a href="https://futura-programadora.github.io/VionTech-ofc/" target="_blank">
-                        <!--icone site viontech-->
                         <i class="ri-pages-fill"></i>
                     </a>
                 </section>
@@ -220,9 +217,8 @@
         </footer>
         <section class="copy">
             <p>&copy; <span id="current-year"></span> VionManager / VIonTech. Todos os direitos reservados.</p>
-            <script>//data do ano
+            <script>
                 document.getElementById('current-year').textContent = new Date().getFullYear();
-
             </script>
         </section>
         <script src="./site/scripts/menutoggle.js"></script>
