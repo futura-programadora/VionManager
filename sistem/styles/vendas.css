@@ -1,144 +1,87 @@
 @charset "UTF-8";
+@import url("./sistema.css");
 
-:root {
-    --branco: #FFFFFF;
-    --preto: #000000;
-    --cinza-claro: #D9D9D9;
-    --branco-rosado: #F2F2F2;
-    --grafite: #333333;
-    --roxo-claro: #EFD4FF;
-    --roxo-logo: #AFA4CF;
-    --roxo-escuro: #340C5B;
-    --roxo-medio: #7663AD;
-    --roxo: #5A2E8C;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-body {
-    background-color: var(--branco-rosado);
-}
-
-.tela-de-movimento {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    padding: 10px;
-    
-}
-
-.pagina {
-    text-align: center;
-    font-size: 16px;
-    color: gray;
-    padding: 10px 0;
-}
-
-/*resumo das vendas */
 .valores-sobre-vendas {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 14px;
+}
+
+.valores-sobre-vendas > div {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 18px;
+    box-shadow: var(--shadow);
+    min-width: 0;
+}
+
+.valores-sobre-vendas p {
+    color: var(--muted);
+    font-size: 0.82rem;
+    margin-bottom: 8px;
+}
+
+.valores-sobre-vendas h2 {
+    font-family: var(--font-display);
+    font-size: 1.7rem;
+    font-weight: 560;
+}
+
+.valores-sobre-vendas > div.valor1 {
+    background: linear-gradient(145deg, #2f1b52, #4a2d78);
+    border-color: transparent;
+}
+
+.valor1 p,
+.valor1 h2 {
+    color: #fff;
+}
+
+.leitura-vendas {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 16px;
+}
+
+.participacao {
+    display: grid;
+    grid-template-columns: 168px 1fr;
+    gap: 18px;
     align-items: center;
-    gap: 10px;
-    width: 100%;
-    padding: 10px 5px;
-    margin: 10px 0px;
+}
 
-    & div {
-        padding: 20px;
-        border-radius: 5px;
-        box-shadow: 0 0 5px rgba(0,0,0,0.1);
-        background-color: var(--branco);
-        flex: 1 1 200px;
+@media (max-width: 1100px) {
+    .valores-sobre-vendas {
+        grid-template-columns: 1fr 1fr;
+    }
 
-        & p {
-            font-size: 14px;
-            color: var(--grafite);
-            font-weight: 100;
-            margin-bottom: 15px;
-        }
-
-        & h2 {
-            color: var(--roxo-medio);
-        }
+    .valores-sobre-vendas .valor1 {
+        grid-column: 1 / -1;
     }
 }
 
+@media (max-width: 900px) {
+    .leitura-vendas,
+    .participacao {
+        grid-template-columns: 1fr;
+    }
 
+    .participacao {
+        justify-items: center;
+    }
 
-/*tabela*/
-.relatorio {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
+    .participacao > div:last-child {
+        justify-self: stretch;
+    }
 }
 
-.relatorio h2 {
-    font-size: medium;
-    font-weight: bold;
+@media (max-width: 700px) {
+    .valores-sobre-vendas {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .valores-sobre-vendas .valor1 {
+        grid-column: auto;
+    }
 }
-
-.tabela-completa {
-    background-color: var(--branco);
-    border-radius: 5px;
-    margin: 20px 5px 5px 5px;
-    padding: 20px;
-    width: 100%;
-    max-height: 500px;
-}
-
-
-.tabela-vendas {
-    width: 100%;
-    overflow-x: auto;
-    border: 1px solid var(--cinza-claro);
-    border-radius: 6px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-}
-
-.tabela-vendas table {
-    min-width: 900px; /* força scroll horizontal se a tela for menor */
-    width: 100%;
-    border-collapse: collapse;
-}
-
-
-.tabela-vendas th,
-.tabela-vendas td {
-    padding: 12px 15px;
-    text-align: left;
-    border: none;
-}
-
-.cabecalho-tabela th {
-    background-color: var(--roxo-claro);
-    color: var(--preto);
-    font-weight: bold;
-    border: none;
-}
-
-.linhas-zebradas tr:nth-child(odd) {
-    background-color: #f9f9f9;
-}
-
-.linhas-zebradas tr:nth-child(even) {
-    background-color: #f2f2f2;
-}
-
-.linhas-zebradas tr:hover {
-    background-color: #e2e2e2;
-    transition: background-color 0.2s ease;
-}
-
-/*RESPONSIVIDADE*/
-
-@media (max-width: 810px) {
-}
-    

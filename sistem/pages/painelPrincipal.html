@@ -4,126 +4,185 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-
-
-    <!--CSS-->
-    <link rel="stylesheet" href="../styles/menu.css">
     <link rel="stylesheet" href="../styles/painelPrincipal.css">
     <title>VionManager - painel principal</title>
 </head>
 
 <body>
-    <section class="container">
-
-        <!--MENU FIXO-->
-        <section class="menu">
-
+    <aside class="menu">
+        <a class="marca" href="../pages/painelPrincipal.html">
             <img id="vionmanager" src="../images/VionManager_logo.jpg" alt="logo vionManager">
+            <div>
+                <strong>VionManager</strong>
+                <span>Operação</span>
+            </div>
+        </a>
+        <nav class="menu-normal">
+            <a class="ativo" title="Painel Principal" href="#"><i class="ri-dashboard-line"></i><span>Painel</span></a>
+            <a title="Clientes" href="../pages/clientes.html"><i class="ri-user-search-line"></i><span>Clientes</span></a>
+            <a title="Vendas" href="../pages/vendas.html"><i class="ri-shopping-cart-2-line"></i><span>Vendas</span></a>
+            <a title="Produtos e Serviços" href="../pages/produtos.html"><i class="ri-archive-line"></i><span>Produtos</span></a>
+            <a title="Financeiro" href="../pages/financeiro.html"><i class="ri-money-dollar-box-line"></i><span>Financeiro</span></a>
+        </nav>
+        <div class="menu-rodape">
+            <a title="Configurações" href="../pages/configuracoes.html"><i class="ri-settings-3-line"></i><span>Configurações</span></a>
+            <a title="Ajuda" href="../pages/ajuda.html"><i class="ri-question-line"></i><span>Ajuda</span></a>
+            <a class="sair" title="Sair" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i><span>Sair</span></a>
+        </div>
+    </aside>
 
+    <div class="app">
+        <header class="topo-app">
+            <div>
+                <p class="kicker">Centro de controle</p>
+                <h1 class="pagina">Painel principal</h1>
+                <p class="subtitulo">Vendas, lucro, clientes do dia e o que pede atenção agora.</p>
+            </div>
+            <div class="topo-acoes">
+                <a class="btn-secundario exportar" href="../pages/vendas.html">Ver vendas</a>
+                <a class="btn" href="../pages/financeiro.html">Abrir financeiro</a>
+            </div>
+            <a class="sair-movel" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i>Sair</a>
+        </header>
 
-
-            <section class="menu-normal">
-                <a title="Painel Principal" href="#"><img src="../images/icons/dashboard-horizontal-fill (3).png"
-                        alt=""></a>
-                <a title="Clientes" href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png"
-                        alt=""></a>
-                <a title="Vendas" href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png"
-                        alt=""></a>
-                <a title="Produtos e Serviços" href="../pages/produtos.html"><img
-                        src="../images/icons/archive-stack-fill (1).png" alt=""></a>
-                <a title="Financeiro" href="../pages/financeiro.html"><img
-                        src="../images/icons/money-dollar-box-line (1).png" alt=""></a>
-                <a title="Configurações" href="../pages/configuracoes.html"><img
-                        src="../images/icons/settings-3-line (2).png" alt=""></a><br><br><br>
-                <a title="Ajuda" href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png"
-                        alt=""></a><br>
-            </section>
-
-
-        </section>
-        <h2 class="pagina">Painel principal</h2>
-        <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
         <section class="tela-de-movimento">
-
-            <section class="particao1">
-                <section class="dados-resumidos">
-                    <div class="dado">
-                        <p>Valor geral de Vendas</p>
-                        <h2>R$ 0,0</h2>
-                    </div>
-                    <div class="dado">
-                        <p>Valor geral de Lucros</p>
-                        <h2>R$ 0,0</h2>
-                    </div>
-                    <div class="dado">
-                        <p>Clientes do dia</p>
-                        <h2>0,0</h2>
-                    </div>
-                </section>
-
-                <section class="tabela-completa">
-                    <section class="relatorio">
-                        <h2>Vendas</h2>
-                        <button class="exportar">Exportar PDF</button>
-                    </section>
-                    <section class="tabela-compras">
-
-                        <table>
-                            <thead class="cabecalho-tabela">
-                                <tr>
-                                    <th>ID Venda</th>
-                                    <th>CPF do Cliente</th>
-                                    <th>Nome do Cliente</th>
-                                    <th>Email do Cliente</th>
-                                    <th>Telefone</th>
-                                    <th>Compras</th>
-                                    <th>Valor total</th>
-                                    <th>Data de Venda</th>
-
-                                </tr>
-                            </thead>
-                            <tbody class="linhas-zebradas">
-                                <tr>
-                                    <td>001</td>
-                                    <td>123.456.789-00</td>
-                                    <td>João da Silva</td>
-                                    <td>joao@gmail.com</td>
-                                    <td>(11) 95118-2656</td>
-                                    <td>3</td>
-                                    <td>R$ 340,00</td>
-                                    <td>16/07/2025</td>
-                                </tr>
-                                <!-- Outras linhas podem ser adicionadas aqui -->
-                            </tbody>
-                        </table>
-                    </section>
-                </section>
-
+            <section class="faixa-metricas dados-resumidos">
+                <article class="metrica destaque dado">
+                    <p>Valor geral de Vendas</p>
+                    <h2 data-kpi="vendas">R$ 0,0</h2>
+                    <span class="nota">Acumulado registrado no painel</span>
+                </article>
+                <article class="metrica dado">
+                    <p>Valor geral de Lucros</p>
+                    <h2 data-kpi="lucros">R$ 0,0</h2>
+                    <span class="nota">Resultado após despesas</span>
+                </article>
+                <article class="metrica dado">
+                    <p>Clientes do dia</p>
+                    <h2 data-kpi="clientes">0,0</h2>
+                    <span class="nota">Atendimentos de hoje</span>
+                </article>
             </section>
 
-            <!--resumos-->
-            <section class="particao2">
-                <section class="despesas-container">
-                    <h2>Despesas</h2>
-                    <section class="despesas-resumo">
-
-                        <div class="despesa">
-                            <p>Descrição da despesa que só aparece se já estiver perto da data.</p>
+            <section class="grade-painel">
+                <div class="coluna-principal particao1">
+                    <section class="painel-viz" data-viz="painel">
+                        <header>
+                            <h2>Relação lucro e vendas</h2>
+                            <span class="legenda">Calculado com os indicadores acima</span>
+                        </header>
+                        <div class="vazio" data-vazio>
+                            <strong>Ainda sem movimento para desenhar</strong>
+                            <p>Quando vendas e lucros saírem de zero, a margem aparece neste anel.</p>
+                        </div>
+                        <div class="pulso" data-conteudo hidden>
+                            <div class="pulso-anel">
+                                <svg viewBox="0 0 120 120" aria-hidden="true">
+                                    <circle cx="60" cy="60" r="48" fill="none" stroke="#efe8f8" stroke-width="10"></circle>
+                                    <circle data-anel cx="60" cy="60" r="48" fill="none" stroke="#4c2d78" stroke-width="10" stroke-linecap="round"></circle>
+                                </svg>
+                                <div class="centro">
+                                    <strong data-anel-valor>0%</strong>
+                                    <span>margem</span>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="legenda">A margem usa apenas os valores gerais já exibidos no painel. Sem série histórica no sistema, o gráfico permanece neste recorte.</p>
+                            </div>
                         </div>
                     </section>
-                </section>
 
-                <div class="estoque-resumo">
-                    <p class="em-falta-titulo">Produtos em falta</p>
-                    <section class="estoque-em-falta">
-                        <p>Aqui ficara os dados do produto em falta.</p>
+                    <section class="tabela-completa">
+                        <section class="relatorio">
+                            <h2>Vendas</h2>
+                            <button class="exportar">Exportar PDF</button>
+                        </section>
+                        <section class="tabela-compras">
+                            <table>
+                                <thead class="cabecalho-tabela">
+                                    <tr>
+                                        <th>ID Venda</th>
+                                        <th>CPF do Cliente</th>
+                                        <th>Nome do Cliente</th>
+                                        <th>Email do Cliente</th>
+                                        <th>Telefone</th>
+                                        <th>Compras</th>
+                                        <th>Valor total</th>
+                                        <th>Data de Venda</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="linhas-zebradas">
+                                    <tr>
+                                        <td>001</td>
+                                        <td>123.456.789-00</td>
+                                        <td>João da Silva</td>
+                                        <td>joao@gmail.com</td>
+                                        <td>(11) 95118-2656</td>
+                                        <td>3</td>
+                                        <td>R$ 340,00</td>
+                                        <td>16/07/2025</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </section>
                     </section>
                 </div>
+
+                <aside class="coluna-lateral particao2">
+                    <section class="despesas-container">
+                        <h2>Despesas</h2>
+                        <section class="despesas-resumo">
+                            <div class="despesa">
+                                <p>Descrição da despesa que só aparece se já estiver perto da data.</p>
+                            </div>
+                        </section>
+                    </section>
+
+                    <div class="estoque-resumo">
+                        <p class="em-falta-titulo">Produtos em falta</p>
+                        <section class="estoque-em-falta">
+                            <p>Aqui ficara os dados do produto em falta.</p>
+                        </section>
+                    </div>
+
+                    <section class="painel-viz">
+                        <header>
+                            <h2>Atividade recente</h2>
+                            <span class="legenda">Último registro da tabela</span>
+                        </header>
+                        <div class="trilha-atividade">
+                            <article class="evento">
+                                <span class="ponto"></span>
+                                <div>
+                                    <h3>João da Silva</h3>
+                                    <p>3 itens · 16/07/2025</p>
+                                </div>
+                                <strong>R$ 340,00</strong>
+                            </article>
+                        </div>
+                    </section>
+                </aside>
             </section>
         </section>
+    </div>
 
-    </section>
+    <nav class="nav-movel" aria-label="Navegação principal">
+        <a class="ativo" href="#"><i class="ri-dashboard-line"></i>Painel</a>
+        <a href="../pages/clientes.html"><i class="ri-user-search-line"></i>Clientes</a>
+        <a href="../pages/vendas.html"><i class="ri-shopping-cart-2-line"></i>Vendas</a>
+        <a href="../pages/produtos.html"><i class="ri-archive-line"></i>Estoque</a>
+        <a href="../pages/financeiro.html"><i class="ri-money-dollar-box-line"></i>Caixa</a>
+    </nav>
+
+    <script src="../scripts/app.js"></script>
 </body>
 
 </html>

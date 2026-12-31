@@ -4,45 +4,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!--CSS-->
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles/mainLogineCadastro.css">
     <title>VionManager - Login</title>
 </head>
 
 <body>
     <section class="container">
-        <form action="../../sistem/pages/painelPrincipal.html" class="login">
-            <img src="../images/VionManager_logo.jpg" alt="">
-            <div class="login-ou-cadastro">
-                <a href="#">Login</a>
-                <a href="./cadastro.html">Cadastro</a>
-            </div><br>
+        <aside class="painel-acesso">
+            <a href="../../index.html">
+                <img src="../images/VionManager_logo.jpg" alt="Logo VionManager">
+            </a>
+            <div>
+                <h1>Entre para acompanhar a operação.</h1>
+                <p>Vendas, estoque, clientes e financeiro no mesmo painel.</p>
+            </div>
+            <p>VionManager / VionTech</p>
+        </aside>
 
-            <fieldset>
-                <legend><label for="cpfEmail">CNPJ/CPF ou Email</label></legend>
-                <input type="text" name="cpfEmail" id="cpfEmail" required>
-            </fieldset>
+        <section class="area-form">
+            <form action="../../sistem/pages/painelPrincipal.html" class="login">
+                <img src="../images/VionManager_logo.jpg" alt="">
+                <div class="login-ou-cadastro">
+                    <a href="#">Login</a>
+                    <a href="./cadastro.html">Cadastro</a>
+                </div>
 
-            <fieldset>
-                <legend><label for="senha">Senha</label></legend>
-                <input type="password" name="senha" id="senha" required>
-            </fieldset>
+                <fieldset>
+                    <legend><label for="cpfEmail">CNPJ/CPF ou Email</label></legend>
+                    <input type="text" name="cpfEmail" id="cpfEmail" required>
+                </fieldset>
 
-            <fieldset>
+                <fieldset>
+                    <legend><label for="senha">Senha</label></legend>
+                    <input type="password" name="senha" id="senha" required>
+                </fieldset>
 
-                <legend><label for="confirmarSenha">Confirmar senha</label></legend>
-                <input type="password" name="confirmarSenha" id="confirmarSenha" required>
-            </fieldset>
+                <fieldset>
+                    <legend><label for="confirmarSenha">Confirmar senha</label></legend>
+                    <input type="password" name="confirmarSenha" id="confirmarSenha" required>
+                </fieldset>
 
-            <a href="../pages/recuperarConta.html">Perdeu acesso? recupere sua conta!</a><br>
+                <a href="../pages/recuperarConta.html">Perdeu acesso? recupere sua conta!</a>
 
-            <section class="botao-e-voltar">
-                <button class="logar">Logar</button>
-                <a href="../../index.html">- Voltar </a>
-            </section>
-
-        </form>
+                <section class="botao-e-voltar">
+                    <button class="logar">Logar</button>
+                    <a href="../../index.html">Voltar ao site</a>
+                </section>
+            </form>
+        </section>
     </section>
 </body>
 
