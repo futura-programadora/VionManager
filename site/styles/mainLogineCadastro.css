@@ -1,160 +1,334 @@
 @charset "UTF-8";
+@import url("./marca.css");
 
-:root {
-    --branco: #FFFFFF;
-    --preto: #000000;
-    --cinza-claro: #D9D9D9;
-    --branco-rosado: #F2F2F2;
-    --grafite: #333333;
-    --roxo-claro: #EFD4FF;
-    --roxo-logo: #AFA4CF;
-    --roxo-escuro: #340C5B;
-    --roxo-medio: #7663AD;
-    --roxo: #5A2E8C;
+body, html {
+    min-height: 100vh;
+    background: var(--paper);
 }
 
-* {
-    padding: 0px;
-    margin: 0px;
-
+.container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
 }
 
-a {
-    color: var(--branco);
-    text-decoration: none;
-}
-
-
-.container, body, html {
-    display: flex;/*ja centralizou o container*/
+.painel-acesso {
+    background:
+        radial-gradient(500px 280px at 20% 10%, rgba(203, 188, 230, 0.22), transparent 60%),
+        linear-gradient(165deg, #1b1230, #2a1848 60%, #3b2463);
+    color: #fff;
+    padding: 48px 8%;
+    display: flex;
     flex-direction: column;
-    background-attachment: fixed;   
-    background-repeat: no-repeat;
-    background-size: cover; 
-    background: linear-gradient(to right, var(--preto), var(--roxo-escuro),var(--roxo) );
-    height: 100vh;
-    
-    min-height: 100%;
-    width: 100%;
+    justify-content: space-between;
 }
 
-/*FORMULARIO*/
+.painel-acesso img {
+    width: 72px;
+    height: 72px;
+    border-radius: 18px;
+    object-fit: cover;
+    transform: scale(1.12);
+}
+
+.painel-acesso h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 560;
+    line-height: 1.05;
+    max-width: 10ch;
+    margin: 28px 0 12px;
+}
+
+.painel-acesso p { color: var(--mist); max-width: 32ch; }
+
+.area-form {
+    display: grid;
+    place-items: center;
+    padding: 32px 20px;
+}
+
 form {
-    
-    margin: auto;
-    background-color: #09090967;
-    width: 500px;
-    padding: 20px;
-    text-align: center;
-    border-radius: 10px;
+    width: min(520px, 100%);
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 28px 24px;
+    box-shadow: 0 18px 40px rgba(42, 24, 72, 0.08);
 }
 
-form > img {
-    border-radius: 50%;
-    width: 80px;
-    margin-bottom: 25px;
+form > img { display: none; }
+
+form form {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+    border-radius: 0;
+}
+
+.cadastro select {
+    width: 100%;
+    margin-top: 6px;
+    margin-bottom: 8px;
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 10px 12px;
 }
 
 .login-ou-cadastro {
-    padding: 10px 0px;
     display: flex;
-    margin: auto;
-    align-items: center;
-    justify-content: space-around;
-    border-bottom: 1px solid var(--branco);
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 18px;
+}
 
-    & a[href="#"] {
-        background-color: #ffffff5c;
-        padding: 10px ;
-        border-radius: 5px;
-    }
+.login-ou-cadastro a {
+    padding: 8px 14px;
+    border-radius: 999px;
+    color: var(--muted);
+}
+
+.login-ou-cadastro a[href="#"] {
+    background: var(--blush);
+    color: var(--ink);
+    font-weight: 600;
 }
 
 fieldset {
-    background-color: #33333372;
-    text-align: left;
-    padding: 0px 10px;
-    border-radius: 5px;
-    color: var(--branco);
-    margin: 20px 10px;
-
-    & legend {
-        padding: 0px 5px;
-    }
+    border: 0;
+    margin: 12px 0;
 }
 
-input {
-    background-color: #00000000;
+legend, label {
+    font-size: 0.86rem;
+    color: var(--muted);
+    font-weight: 600;
+}
+
+input, select {
     width: 100%;
-    border: none;
-    height: 20px;
-    margin: 5px;
-    color: var(--branco);
+    margin-top: 6px;
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 10px 12px;
 }
 
-input:focus {
-    outline: none;
-    border-color: var(--cinza); /* ou mantenha igual ao padrão */
-    box-shadow: none;
-}
-
-/*CADASTRO*/
-select {
-    width: 90%;
-    padding: 5px;
-    border-radius: 5px;
+form > a {
+    display: inline-block;
+    margin: 8px 0 4px;
+    color: var(--primary);
+    font-size: 0.9rem;
 }
 
 .checkbox-area {
     display: flex;
-    align-items: center;
-    gap: 10px; /* Espaço entre o checkbox e o texto */
-    margin: 15px 0;
-    color: var(--branco); /* ou a cor que quiser para o texto */
+    gap: 10px;
+    align-items: flex-start;
+    margin: 12px 0;
     font-size: 0.9rem;
 }
 
-.checkbox-area input[type="checkbox"] {
-    width: 16px;
-    height: 16px;
-    accent-color: var(--roxo); /* opcional, define a cor de destaque do checkbox */
-    cursor: pointer;
-}
-
-.checkbox-area label {
-    cursor: pointer;
-    user-select: none;
-}
+.checkbox-area input { width: 16px; margin-top: 4px; }
+.checkbox-area a { color: var(--primary); }
 
 .botao-e-voltar {
     display: flex;
     flex-direction: column;
-
-    & button {
-        padding: 10px  5px;
-        border-radius: 5px;
-        margin: 10px 0px;
-        background-color: var(--preto);
-        border: none;
-        color: var(--branco);
-        font-weight: 600;
-    }
-
-    & button:hover {
-        background-color: #333333;
-    }
-
-    & a {
-        background-color: rgba(255, 192, 203, 0.175);
-        border-radius: 5px;
-        padding: 5px;
-    }
+    gap: 10px;
+    margin-top: 16px;
 }
 
+.botao-e-voltar button {
+    background: var(--primary);
+    color: #fff;
+    border: 0;
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
 
-@media (max-width: 500px) {
-    form {
-        width: 90%;
-        margin: 5px;
+.botao-e-voltar a {
+    text-align: center;
+    color: var(--muted);
+}
+
+.cadastro { width: min(640px, 100%); }
+
+[hidden] { display: none !important; }
+
+.etapas-cadastro {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    list-style: none;
+    margin: 0 0 22px;
+}
+
+.etapas-cadastro li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: default;
+}
+
+.etapas-cadastro li.concluida { cursor: pointer; color: var(--primary); }
+
+.etapas-cadastro span {
+    width: 26px;
+    height: 26px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--blush);
+    color: var(--muted);
+    flex: 0 0 auto;
+}
+
+.etapas-cadastro li.ativa,
+.etapas-cadastro li.concluida { color: var(--ink); }
+
+.etapas-cadastro li.ativa span,
+.etapas-cadastro li.concluida span {
+    background: var(--primary);
+    color: #fff;
+}
+
+.etapa-cadastro h2 {
+    font-family: var(--font-display);
+    font-size: 1.55rem;
+    font-weight: 560;
+    margin-bottom: 6px;
+}
+
+.kicker-etapa {
+    color: var(--lilac);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.ajuda-etapa {
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.cadastro .planos {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.planos-opcoes {
+    display: grid;
+    gap: 10px;
+}
+
+.plano-opcao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    text-align: left;
+    background: var(--ivory);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px 16px;
+    cursor: pointer;
+}
+
+.plano-opcao span { color: var(--muted); font-weight: 600; }
+
+.plano-opcao:hover,
+.plano-opcao.selecionado {
+    border-color: var(--primary);
+    background: var(--blush);
+}
+
+.plano-opcao.selecionado span { color: var(--primary); }
+
+.resumo-cadastro {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.resumo-cadastro div {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.resumo-cadastro dt { color: var(--muted); }
+.resumo-cadastro dd { font-weight: 600; text-align: right; }
+
+.erro-etapa {
+    color: #9b2c4a;
+    font-size: 0.9rem;
+    margin-top: 12px;
+}
+
+.navegacao-etapas {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.navegacao-etapas button {
+    flex: 1;
+    border: 0;
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.voltar-etapa {
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--line) !important;
+}
+
+.avancar-etapa,
+.navegacao-etapas .cadastrar {
+    background: var(--primary);
+    color: #fff;
+}
+
+.endereco-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 12px;
+}
+
+@media (max-width: 900px) {
+    .container { grid-template-columns: 1fr; }
+    .painel-acesso { min-height: auto; padding: 28px 20px; gap: 18px; }
+    .painel-acesso h1 { max-width: none; font-size: 2rem; }
+    .endereco-grid { grid-template-columns: 1fr; }
+    .etapas-cadastro { grid-template-columns: 1fr 1fr; }
+    .etapas-cadastro li { font-size: 0.78rem; }
+    form > img {
+        display: block;
+        width: 72px;
+        height: 72px;
+        border-radius: 16px;
+        margin: 0 auto 16px;
+        object-fit: cover;
     }
 }

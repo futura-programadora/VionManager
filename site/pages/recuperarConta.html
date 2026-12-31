@@ -3,11 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/mainLogineCadastro.css">
     <title>VionManager - Recuperação de conta</title>
 </head>
 <body>
     <section class="container">
-        
+        <aside class="painel-acesso">
+            <a href="../../index.html">
+                <img src="../images/VionManager_logo.jpg" alt="Logo VionManager">
+            </a>
+            <div>
+                <h1>Recupere o acesso à sua conta.</h1>
+                <p>Informe o e-mail ou documento usado no cadastro.</p>
+            </div>
+            <p>VionManager / VionTech</p>
+        </aside>
+        <section class="area-form">
+            <form>
+                <img src="../images/VionManager_logo.jpg" alt="Logo VionManager">
+                <h2 style="font-family:Fraunces,serif;text-align:center;margin-bottom:8px;">Recuperar conta</h2>
+                <fieldset>
+                    <legend><label for="recuperar">CNPJ/CPF ou Email</label></legend>
+                    <input type="text" id="recuperar" name="recuperar">
+                </fieldset>
+                <section class="botao-e-voltar">
+                    <button type="submit">Enviar instruções</button>
+                    <a href="./login.html">Voltar ao login</a>
+                </section>
+            </form>
+        </section>
     </section>
 </body>
 </html>

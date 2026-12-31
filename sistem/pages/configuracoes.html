@@ -4,162 +4,184 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-
-    <!--CSS-->
     <link rel="stylesheet" href="../styles/menu.css">
     <link rel="stylesheet" href="../styles/configuracoes.css">
     <title>VionManager - Configurações</title>
 </head>
 
 <body>
-    <section class="container">
-
-        <!--MENU FIXO-->
-        <section class="menu">
+    <aside class="menu">
+        <a class="marca" href="../pages/painelPrincipal.html">
             <img id="vionmanager" src="../images/VionManager_logo.jpg" alt="logo vionManager">
+            <div>
+                <strong>VionManager</strong>
+                <span>Operação</span>
+            </div>
+        </a>
+        <nav class="menu-normal">
+            <a title="Painel Principal" href="../pages/painelPrincipal.html"><i class="ri-dashboard-line"></i><span>Painel</span></a>
+            <a title="Clientes" href="../pages/clientes.html"><i class="ri-user-search-line"></i><span>Clientes</span></a>
+            <a title="Vendas" href="../pages/vendas.html"><i class="ri-shopping-cart-2-line"></i><span>Vendas</span></a>
+            <a title="Produtos e Serviços" href="../pages/produtos.html"><i class="ri-archive-line"></i><span>Produtos</span></a>
+            <a title="Financeiro" href="../pages/financeiro.html"><i class="ri-money-dollar-box-line"></i><span>Financeiro</span></a>
+        </nav>
+        <div class="menu-rodape">
+            <a class="ativo" title="Configurações" href="#"><i class="ri-settings-3-line"></i><span>Configurações</span></a>
+            <a title="Ajuda" href="../pages/ajuda.html"><i class="ri-question-line"></i><span>Ajuda</span></a>
+            <a class="sair" title="Sair" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i><span>Sair</span></a>
+        </div>
+    </aside>
 
+    <div class="app">
+        <header class="topo-app">
+            <div>
+                <p class="kicker">Conta e preferências</p>
+                <h1 class="pagina">Configurações da Empresa</h1>
+                <p class="subtitulo">Dados fiscais, avisos, segurança e o plano em uso.</p>
+            </div>
+            <a class="sair-movel" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i>Sair</a>
+        </header>
 
-            <section class="menu-normal">
-                <a title="Painel Principal" href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
-                        alt=""></a>
-                <a title="Clientes" href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt=""></a>
-                <a title="Vendas" href="../pages/vendas.html"><img src="../images/icons/shopping-cart-2-fill (1).png" alt=""></a>
-                <a title="Produtos e Serviços" href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt=""></a>
-                <a title="Financeiro" href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png" alt=""></a>
-                <a title="Configurações" href="#"><img src="../images/icons/settings-3-line (2).png"
-                        alt=""></a><br><br><br>
-                <a title="Ajuda" href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt=""></a><br>
-            </section>
-
-            
-        </section>
-
-        <h1 class="pagina">Configurações da Empresa</h1>
-        <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
         <section class="tela-de-movimento">
+            <div class="grade-config">
+                <nav class="indice-config" aria-label="Seções de configuração">
+                    <a href="#dados">Dados da Empresa</a>
+                    <a href="#preferencias">Preferências Gerais</a>
+                    <a href="#financeiro">Financeiro</a>
+                    <a href="#notificacoes">Notificações</a>
+                    <a href="#seguranca">Segurança e Senha</a>
+                    <a href="#plano">Plano Atual</a>
+                    <a href="#tela">Personalização de Tela</a>
+                    <a href="#backup">Backup</a>
+                </nav>
 
-
-            
-
-            <!-- Dados da empresa -->
-            <details>
-                <summary>Dados da Empresa</summary>
                 <div>
-                    <label>Nome da Empresa <input type="text" /></label><br />
-                    <label>CNPJ/CPF <input type="text" /></label><br />
-                    <label>Email Empresarial <input type="email" /></label><br />
-                    <label>Telefone <input type="text" /></label><br />
-                    <label>Logotipo <input type="file" /></label>
-                    <div class="visualizar-logo"><img src="" alt="">logo</div>
+                    <details id="dados" open>
+                        <summary>Dados da Empresa</summary>
+                        <div>
+                            <label>Nome da Empresa <input type="text" /></label>
+                            <label>CNPJ/CPF <input type="text" /></label>
+                            <label>Email Empresarial <input type="email" /></label>
+                            <label>Telefone <input type="text" /></label>
+                            <label>Logotipo <input type="file" /></label>
+                            <div class="visualizar-logo"><img src="" alt="">logo</div>
+                        </div>
+                    </details>
+
+                    <details id="preferencias">
+                        <summary>Preferências Gerais</summary>
+                        <div>
+                            <label>Idioma
+                                <select>
+                                    <option>Português</option>
+                                    <option>Inglês</option>
+                                </select>
+                            </label>
+                            <label>Tema do sistema
+                                <select>
+                                    <option>Claro</option>
+                                    <option>Escuro</option>
+                                </select>
+                            </label>
+                            <label>Fuso Horário
+                                <input type="text" placeholder="Ex: GMT-3" />
+                            </label>
+                        </div>
+                    </details>
+
+                    <details id="financeiro">
+                        <summary>Financeiro</summary>
+                        <div>
+                            <label>Moeda padrão
+                                <select>
+                                    <option>R$ - Real</option>
+                                    <option>$ - Dólar</option>
+                                    <option>€ - Euro</option>
+                                </select>
+                            </label>
+                            <label>Vencimento padrão
+                                <input type="number" placeholder="Dias após venda" />
+                            </label>
+                            <label>Formato de data
+                                <select>
+                                    <option>dd/mm/aaaa</option>
+                                    <option>mm/dd/aaaa</option>
+                                </select>
+                            </label>
+                        </div>
+                    </details>
+
+                    <details id="notificacoes">
+                        <summary>Notificações</summary>
+                        <div>
+                            <label><input type="checkbox" /> Notificações por e-mail</label>
+                            <label><input type="checkbox" /> Alerta de estoque baixo</label>
+                            <label><input type="checkbox" /> Alertar contas a vencer</label>
+                        </div>
+                    </details>
+
+                    <details id="seguranca">
+                        <summary>Segurança e Senha</summary>
+                        <div>
+                            <label>Nova Senha <input type="password" /></label>
+                            <label>Confirme a Senha <input type="password" /></label>
+                            <label><input type="checkbox" /> Ativar autenticação em dois fatores (2FA)</label>
+                        </div>
+                    </details>
+
+                    <details id="plano">
+                        <summary>Plano Atual</summary>
+                        <div>
+                            <p><strong>Plano:</strong> Teste de 7 dias </p>
+                            <p><strong>Recursos disponíveis:</strong> 5 usuários, 100 clientes, exportações limitadas</p>
+                            <button>Alterar Plano</button>
+                        </div>
+                    </details>
+
+                    <details id="tela">
+                        <summary>Personalização de Tela</summary>
+                        <div>
+                            <label>Cor do sistema
+                                <input type="color" value="#A855F7" />
+                            </label>
+                            <label>Layout preferido
+                                <select>
+                                    <option>Menu lateral fixo</option>
+                                    <option>Menu retrátil</option>
+                                </select>
+                            </label>
+                        </div>
+                    </details>
+
+                    <details id="backup">
+                        <summary>Backup</summary>
+                        <div>
+                            <button>Fazer Backup Manual</button>
+                            <p>Último backup: 01/07/2025</p>
+                            <label><input type="checkbox" /> Ativar backup automático semanal</label>
+                        </div>
+                    </details>
                 </div>
-            </details>
-
-            <!-- Preferências gerais -->
-            <details>
-                <summary>Preferências Gerais</summary>
-                <div>
-                    <label>Idioma
-                        <select>
-                            <option>Português</option>
-                            <option>Inglês</option>
-                        </select>
-                    </label><br />
-                    <label>Tema do sistema
-                        <select>
-                            <option>Claro</option>
-                            <option>Escuro</option>
-                        </select>
-                    </label><br />
-                    <label>Fuso Horário
-                        <input type="text" placeholder="Ex: GMT-3" />
-                    </label>
-                </div>
-            </details>
-
-            <!-- Financeiro -->
-            <details>
-                <summary>Financeiro</summary>
-                <div>
-                    <label>Moeda padrão
-                        <select>
-                            <option>R$ - Real</option>
-                            <option>$ - Dólar</option>
-                            <option>€ - Euro</option>
-                        </select>
-                    </label><br />
-                    <label>Vencimento padrão
-                        <input type="number" placeholder="Dias após venda" />
-                    </label><br />
-                    <label>Formato de data
-                        <select>
-                            <option>dd/mm/aaaa</option>
-                            <option>mm/dd/aaaa</option>
-                        </select>
-                    </label>
-                </div>
-            </details>
-
-            <!-- Notificações -->
-            <details>
-                <summary>Notificações</summary>
-                <div>
-                    <label><input type="checkbox" /> Notificações por e-mail</label><br />
-                    <label><input type="checkbox" /> Alerta de estoque baixo</label><br />
-                    <label><input type="checkbox" /> Alertar contas a vencer</label>
-                </div>
-            </details>
-
-            <!-- Segurança -->
-            <details>
-                <summary>Segurança e Senha</summary>
-                <div>
-                    <label>Nova Senha <input type="password" /></label><br />
-                    <label>Confirme a Senha <input type="password" /></label><br />
-                    <label><input type="checkbox" /> Ativar autenticação em dois fatores (2FA)</label>
-                </div>
-            </details>
-
-            <!-- Plano atual -->
-            <details>
-                <summary>Plano Atual</summary>
-                <div>
-                    <p><strong>Plano:</strong> Teste de 7 dias </p>
-                    <p><strong>Recursos disponíveis:</strong> 5 usuários, 100 clientes, exportações limitadas</p>
-                    <button>Alterar Plano</button>
-                </div>
-            </details>
-
-            <!-- Personalização de tela -->
-            <details>
-                <summary>Personalização de Tela</summary>
-                <div>
-                    <label>Cor do sistema
-                        <input type="color" value="#A855F7" />
-                    </label><br />
-                    <label>Layout preferido
-                        <select>
-                            <option>Menu lateral fixo</option>
-                            <option>Menu retrátil</option>
-                        </select>
-                    </label>
-                </div>
-            </details>
-
-            <!-- Backup -->
-            <details>
-                <summary>Backup</summary>
-                <div>
-                    <button>Fazer Backup Manual</button><br />
-                    <p>Último backup: 01/07/2025</p>
-                    <label><input type="checkbox" /> Ativar backup automático semanal</label>
-                </div>
-            </details>
-
-
-
+            </div>
         </section>
-    </section>
+    </div>
+
+    <nav class="nav-movel" aria-label="Navegação principal">
+        <a href="../pages/painelPrincipal.html"><i class="ri-dashboard-line"></i>Painel</a>
+        <a href="../pages/clientes.html"><i class="ri-user-search-line"></i>Clientes</a>
+        <a href="../pages/vendas.html"><i class="ri-shopping-cart-2-line"></i>Vendas</a>
+        <a href="../pages/produtos.html"><i class="ri-archive-line"></i>Estoque</a>
+        <a href="../pages/configuracoes.html"><i class="ri-settings-3-line"></i>Ajustes</a>
+    </nav>
+    <script src="../scripts/app.js"></script>
 </body>
 
 </html>
