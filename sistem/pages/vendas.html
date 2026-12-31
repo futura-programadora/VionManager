@@ -4,9 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-
-    <!--CSS-->
     <link rel="stylesheet" href="../styles/vendas.css">
     <link rel="stylesheet" href="../styles/popover.css">
     <link rel="stylesheet" href="../styles/filtro.css">
@@ -15,31 +20,39 @@
 </head>
 
 <body>
-    <section class="container">
-
-        <!--MENU FIXO-->
-        <section class="menu">
+    <aside class="menu">
+        <a class="marca" href="../pages/painelPrincipal.html">
             <img id="vionmanager" src="../images/VionManager_logo.jpg" alt="logo vionManager">
+            <div>
+                <strong>VionManager</strong>
+                <span>Operação</span>
+            </div>
+        </a>
+        <nav class="menu-normal">
+            <a title="Painel Principal" href="../pages/painelPrincipal.html"><i class="ri-dashboard-line"></i><span>Painel</span></a>
+            <a title="Clientes" href="../pages/clientes.html"><i class="ri-user-search-line"></i><span>Clientes</span></a>
+            <a class="ativo" title="Vendas" href="#"><i class="ri-shopping-cart-2-line"></i><span>Vendas</span></a>
+            <a title="Produtos e Serviços" href="../pages/produtos.html"><i class="ri-archive-line"></i><span>Produtos</span></a>
+            <a title="Financeiro" href="../pages/financeiro.html"><i class="ri-money-dollar-box-line"></i><span>Financeiro</span></a>
+        </nav>
+        <div class="menu-rodape">
+            <a title="Configurações" href="../pages/configuracoes.html"><i class="ri-settings-3-line"></i><span>Configurações</span></a>
+            <a title="Ajuda" href="../pages/ajuda.html"><i class="ri-question-line"></i><span>Ajuda</span></a>
+            <a class="sair" title="Sair" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i><span>Sair</span></a>
+        </div>
+    </aside>
 
+    <div class="app">
+        <header class="topo-app">
+            <div>
+                <p class="kicker">Movimento comercial</p>
+                <h1 class="pagina">Vendas</h1>
+                <p class="subtitulo">Pedidos, ticket e o peso do dia dentro do mês.</p>
+            </div>
+            <a class="sair-movel" href="../../site/pages/login.html"><i class="ri-logout-box-r-line"></i>Sair</a>
+        </header>
 
-            <section class="menu-normal">
-                <a title="Painel Principal" href="../pages/painelPrincipal.html"><img src="../images/icons/dashboard-horizontal-fill (3).png"
-                        alt=""></a>
-                <a title="Clientes" href="../pages/clientes.html"><img src="../images/icons/user-search-fill (1).png" alt=""></a>
-                <a title="Vendas" href="#"><img src="../images/icons/shopping-cart-2-fill (1).png" alt=""></a>
-                <a title="Produtos e Serviços" href="../pages/produtos.html"><img src="../images/icons/archive-stack-fill (1).png" alt=""></a>
-                <a title="Financeiro" href="../pages/financeiro.html"><img src="../images/icons/money-dollar-box-line (1).png" alt=""></a>
-                <a title="Configurações" href="../pages/configuracoes.html"><img src="../images/icons/settings-3-line (2).png"
-                        alt=""></a><br><br><br>
-                <a title="Ajuda" href="../pages/ajuda.html"><img src="../images/icons/question-line (1).png" alt=""></a><br>
-            </section>
-
-        </section>
-        <h2 class="pagina">Vendas</h2>
-        <!--MOVIMENTAÇÃO DOS DADOS DE CADA CATEGORIA-->
         <section class="tela-de-movimento">
-            
-            <!--Filtro-->
             <section class="container-filtro-add">
                 <section class="filtro-container">
                     <h2>filtrar vendas</h2>
@@ -50,19 +63,16 @@
                     </section>
                     <button id="Aplicar-button">Aplicar Filtros</button>
                 </section>
-
                 <button popovertarget="add-pedido">+ Criar pedido</button>
             </section>
 
-            <!--CADASTRAR NOVO PEDIDO TELA-->
             <section popover id="add-pedido" class="cadastrar-container">
+                <h2>Novo pedido</h2>
                 <fieldset>
-
                     <legend><label for="CPF-cliente">CPF do cliente</label></legend>
                     <input id="CPF-cliente" name="CPF-cliente" type="text" placeholder="000.000.000-00">
                 </fieldset>
                 <fieldset>
-
                     <legend><label for="nome-cliente">Nome (opcional)</label></legend>
                     <input id="nome-cliente" name="nome-cliente" type="text">
                 </fieldset>
@@ -80,14 +90,10 @@
                 </fieldset>
                 <fieldset>
                     <legend>Itens</legend>
-
                     <select name="produtos" id="produtos">
                         <option value="">Selecione o produto</option>
                     </select>
-
-                    <div class="lista-itens" id="lista-itens">
-                        <!-- Itens adicionados aparecem aqui -->
-                    </div>
+                    <div class="lista-itens" id="lista-itens"></div>
                 </fieldset>
                 <fieldset>
                     <legend><label for="forma-pagamento">Forma de pagamento</label></legend>
@@ -98,27 +104,74 @@
                         <option value="Pix">Pix</option>
                     </select>
                 </fieldset>
-
                 <button id="criar-pedido">Criar pedido</button>
             </section>
 
-            <!--VALORES RELACIONADOS AS VENDAS-->
             <section class="valores-sobre-vendas">
                 <div class="valor1">
                     <p>Total do dia</p>
-                    <h2>R$ 1.250,00</h2>
+                    <h2 data-kpi="dia">R$ 1.250,00</h2>
                 </div>
                 <div class="valor2">
                     <p>Vendas do mês</p>
-                    <h2>R$ 8.430,00</h2>
+                    <h2 data-kpi="mes">R$ 8.430,00</h2>
                 </div>
                 <div class="valor3">
                     <p>Total de vendas</p>
-                    <h2>152 vendas</h2>
+                    <h2 data-kpi="qtd">152 vendas</h2>
                 </div>
             </section>
 
-            <!--TABELA SOBRE AS VENDAS -->
+            <section class="leitura-vendas">
+                <section class="painel-viz" data-viz="vendas">
+                    <header>
+                        <h2>Peso do dia no mês</h2>
+                        <span class="legenda">Total do dia ÷ vendas do mês</span>
+                    </header>
+                    <div class="vazio" data-vazio hidden>
+                        <strong>Sem valores para comparar</strong>
+                        <p>Os indicadores de vendas ainda estão zerados.</p>
+                    </div>
+                    <div class="participacao" data-conteudo>
+                        <div class="pulso-anel">
+                            <svg viewBox="0 0 120 120" aria-hidden="true">
+                                <circle cx="60" cy="60" r="48" fill="none" stroke="#efe8f8" stroke-width="10"></circle>
+                                <circle data-anel cx="60" cy="60" r="48" fill="none" stroke="#4c2d78" stroke-width="10" stroke-linecap="round"></circle>
+                            </svg>
+                            <div class="centro">
+                                <strong data-anel-valor>0%</strong>
+                                <span>do mês</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="legenda">O anel mostra quanto o total do dia representa nas vendas do mês, usando somente os números já exibidos nesta página.</p>
+                            <div class="medidor" style="margin-top:16px">
+                                <span data-barra-dia></span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="painel-viz">
+                    <header>
+                        <h2>Ticket médio</h2>
+                        <span class="legenda">Mês ÷ quantidade</span>
+                    </header>
+                    <p class="valor" data-ticket style="font-family:var(--font-display);font-size:2rem;">—</p>
+                    <p class="legenda" style="margin-top:8px">Calculado com “Vendas do mês” e “Total de vendas” desta tela. O registro da tabela abaixo permanece como histórico pontual.</p>
+                    <div class="trilha-atividade" style="margin-top:16px">
+                        <article class="evento">
+                            <span class="ponto"></span>
+                            <div>
+                                <h3>João da Silva</h3>
+                                <p>Débito · 16/07/2025</p>
+                            </div>
+                            <strong>R$ 340,00</strong>
+                        </article>
+                    </div>
+                </section>
+            </section>
+
             <section class="tabela-completa">
                 <section class="relatorio">
                     <h2>Registros de vendas</h2>
@@ -149,17 +202,23 @@
                                 <td>3</td>
                                 <td>R$ 340,00</td>
                                 <td>16/07/2025</td>
-                                <td>Débito</td>
+                                <td><span class="badge badge-neutro">Débito</span></td>
                             </tr>
-                            <!-- Outras linhas podem ser adicionadas aqui -->
                         </tbody>
                     </table>
                 </section>
-
-
             </section>
         </section>
-    </section>
+    </div>
+
+    <nav class="nav-movel" aria-label="Navegação principal">
+        <a href="../pages/painelPrincipal.html"><i class="ri-dashboard-line"></i>Painel</a>
+        <a href="../pages/clientes.html"><i class="ri-user-search-line"></i>Clientes</a>
+        <a class="ativo" href="#"><i class="ri-shopping-cart-2-line"></i>Vendas</a>
+        <a href="../pages/produtos.html"><i class="ri-archive-line"></i>Estoque</a>
+        <a href="../pages/financeiro.html"><i class="ri-money-dollar-box-line"></i>Caixa</a>
+    </nav>
+    <script src="../scripts/app.js"></script>
 </body>
 
 </html>

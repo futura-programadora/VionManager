@@ -1,104 +1,85 @@
 @charset "UTF-8";
+@import url("./marca.css");
 
-:root {
-    --branco: #FFFFFF;
-    --preto: #000000;
-    --cinza-claro: #D9D9D9;
-    --branco-rosado: #F2F2F2;
-    --grafite: #333333;
-    --roxo-claro: #EFD4FF;
-    --roxo-logo: #AFA4CF;
-    --roxo-escuro: #340C5B;
-    --roxo-medio: #7663AD;
-    --roxo: #5A2E8C;
-}
-
-* {
-    padding: 0px;
-    margin: 0px;
-    font-family: Arial, Helvetica, sans-serif;
-
-    & a {
-        text-decoration: none;
-    }
-}
-
+main { padding: 48px 6vw 0; }
 
 main > h2 {
-    background-color: var(--branco);
-    text-align: center;
-    border: 1px solid var(--grafite);
-    font-size: 20px;
-    width: 80%;
-    margin: auto;
-    margin-bottom: 40px;
-    margin-top: -60px;
-    padding: 40px 10px;
-    font-family: serif;
-    color: var(--roxo);
-    border-radius: 5px;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    font-weight: 560;
+    margin-bottom: 18px;
 }
 
 .solucoes {
-    width: 80%;
-    margin: auto;
+    border-left: 3px solid var(--lilac);
+    padding: 6px 0 6px 18px;
+    margin-bottom: 36px;
+    max-width: 64ch;
 }
 
-.solucoes > div {
-    border-left: 8px solid rgba(128, 128, 128, 0.51);
-    margin: 50px 0px;
-    padding: 20px;
-
-    & h2{
-        margin-bottom: 10px;
-    }
-}
-
-.principais-servicos {
-    background-color: #D9D9D9;
-    padding: 20px;
-
-}
+.solucoes h2 { font-size: 1.2rem; margin: 0 0 8px; }
+.solucoes p { color: var(--muted); }
 
 .principais-servicos > div {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-    gap: 20px;
-    background-color: var(--branco);
-    padding: 20px 40px;
-    border-radius: 5px;
+    gap: 0;
+    counter-reset: servico;
 }
 
-.principais-servicos > div > ul> h2{
-    margin-bottom: 10px;
+.principais-servicos > div > ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    gap: 8px 18px;
+    padding: 22px 0;
+    border-top: 1px solid var(--line);
+}
+
+.principais-servicos > div > ul::before {
+    counter-increment: servico;
+    content: "0" counter(servico);
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    color: var(--lilac);
+    grid-row: span 2;
+}
+
+.principais-servicos > div > ul > h2 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
 }
 
 .lista {
-    margin-left: 40px;
-    margin-bottom: 20px;
+    display: grid;
+    gap: 6px;
+    color: var(--muted);
+    list-style: disc;
+    padding-left: 18px;
 }
-
-/*parte do mascote e contato*/
 
 .atalho-contato {
     display: flex;
     justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 28px;
+    position: relative;
+    z-index: 2;
 }
 
-.atalho-contato > img {
+.atalho-contato img {
     width: 90px;
-    margin-left: 10px;
-    margin-bottom: -12px;
+    margin: 0 0 -18px 10px;
+    position: relative;
+    z-index: 2;
 }
 
-.atalho-contato > a{
-    background-color: var(--roxo);
-    color: var(--branco);
-    padding: 10px;
-    margin: 20px;
-    border-radius: 5px;
+.atalho-contato a {
+    background: var(--primary);
+    color: #fff;
+    margin-bottom: 16px;
 }
 
-.atalho-contato > a:hover {
-    background-color: var(--roxo-medio);
+@media (max-width: 800px) {
+    .principais-servicos > div > ul { grid-template-columns: 48px 1fr; }
+    .atalho-contato { gap: 16px; }
 }

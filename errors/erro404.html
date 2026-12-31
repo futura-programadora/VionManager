@@ -3,23 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <title>404 - Página não encontrada</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#1b1230; --primary:#4c2d78; --paper:#f4f0f8; --muted:#6d627c; --indigo:#2a1848; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Outfit, sans-serif;
+      padding: 24px;
+      text-align: center;
+    }
+    img { width: 112px; margin: 0 auto 18px; }
+    h1 { font-family: Fraunces, serif; font-size: 4rem; font-weight: 560; }
+    p { color: var(--muted); margin: 8px 0; }
+    a {
+      display: inline-block;
+      margin-top: 18px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+  </style>
 </head>
-<body class="bg-purple-50 flex items-center justify-center min-h-screen px-4">
-
-  <div class="text-center">
-    <!-- Mascote / ilustração -->
-    <img src="pixil-frame-0.png" alt="Mascote VionManager" class="w-40 mx-auto mb-6 opacity-90">
-
-    <h1 class="text-6xl font-bold text-purple-700">404</h1>
-    <p class="text-xl text-gray-800 mt-2">Oops! Página não encontrada</p>
-    <p class="text-gray-600 mb-6">Parece que o bichinho do sistema se perdeu no caminho.</p>
-
-    <a href="/" class="inline-block bg-purple-600 text-white px-6 py-3 rounded-full hover:bg-purple-700 transition">
-      Voltar ao Início
-    </a>
+<body>
+  <div>
+    <img src="pixil-frame-0.png" alt="Mascote VionManager">
+    <h1>404</h1>
+    <p>Oops! Página não encontrada</p>
+    <p>Parece que o bichinho do sistema se perdeu no caminho.</p>
+    <a href="/">Voltar ao Início</a>
   </div>
-
 </body>
 </html>
