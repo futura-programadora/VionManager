@@ -118,5 +118,5 @@ O repositório segue o Gitflow:
 
 Projeto desenvolvido pela equipe **VionTech** para estudo e treinamento em desenvolvimento web.
 
-- Site da VionTech: [https://futura-programadora.github.io/VionTech-ofc/](https://futura-programadora.github.io/VionTech-ofc/)
+- Site da VionTech: [https://viontech.net.br](https://viontech.net.br)
 - Contato de demonstração exibido no site: `viontechofc@gmail.com`
